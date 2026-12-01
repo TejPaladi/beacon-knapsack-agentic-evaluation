@@ -21,6 +21,7 @@ from typing import Any
 
 try:
     from beacon_m6 import (
+        PERSONAS_PATH,
         EVALUATION_DATE,
         _recommendation_helpers,
         beacon_backend_path,
@@ -31,6 +32,7 @@ try:
     )
 except ModuleNotFoundError:
     from code.beacon_m6 import (
+        PERSONAS_PATH,
         EVALUATION_DATE,
         _recommendation_helpers,
         beacon_backend_path,
@@ -267,6 +269,8 @@ def call_model(
     prompt: str,
     schema: dict[str, Any],
 ) -> tuple[str, dict[str, int]]:
+    if "api.groq.com" in base_url:
+        return call_groq_model(base_url, model, prompt, schema)
     native_base = base_url.rstrip("/")
     if native_base.endswith("/v1"):
         native_base = native_base[:-3]
@@ -300,6 +304,53 @@ def call_model(
     return output, {
         "prompt_tokens": int(body.get("prompt_eval_count") or 0),
         "completion_tokens": int(body.get("eval_count") or 0),
+    }
+
+
+# Groq's free on-demand tier caps a request at 8,000 tokens per minute including
+# this reserve. The catalog prompt and schema alone come close to that, so this
+# experiment needs a paid tier (or a smaller catalog) for the hosted model.
+GROQ_MAX_COMPLETION_TOKENS = 4000
+
+
+def call_groq_model(
+    base_url: str,
+    model: str,
+    prompt: str,
+    schema: dict[str, Any],
+) -> tuple[str, dict[str, int]]:
+    """Hosted model through Groq's OpenAI-compatible API with a JSON schema.
+
+    The same schema as the local runs constrains roles and catalog membership.
+    The token cap is larger because the hosted reasoning model spends tokens on
+    reasoning before the JSON answer.
+    """
+
+    try:
+        from robustness_benchmark import post_chat_completions
+    except ModuleNotFoundError:
+        from code.robustness_benchmark import post_chat_completions
+    payload = json.dumps(
+        {
+            "model": model,
+            "messages": [
+                {"role": "system", "content": SYSTEM_PROMPT},
+                {"role": "user", "content": prompt},
+            ],
+            "response_format": {
+                "type": "json_schema",
+                "json_schema": {"name": "meal_plan", "schema": schema},
+            },
+            "temperature": 0,
+            "max_completion_tokens": GROQ_MAX_COMPLETION_TOKENS,
+            "stream": False,
+        }
+    ).encode("utf-8")
+    body = post_chat_completions(base_url, payload, timeout_seconds=300)
+    usage = body.get("usage") or {}
+    return body["choices"][0]["message"].get("content") or "", {
+        "prompt_tokens": int(usage.get("prompt_tokens") or 0),
+        "completion_tokens": int(usage.get("completion_tokens") or 0),
     }
 
 
@@ -484,12 +535,43 @@ def score_selection(
     }
 
 
+def shown_catalog(records: list[dict[str, Any]], per_role: int | None) -> list[dict[str, Any]]:
+    """Return the records the model may see: all, or a fixed random subset per role.
+
+    The subset uses a fixed seed and does not depend on the person, so every
+    person sees the same reduced menu and only the profile differs.
+    """
+
+    if per_role is None:
+        return records
+    import random
+
+    rng = random.Random(1)
+    keep: set[str] = set()
+    for role_symbol in ("M", "S"):
+        ids = sorted(
+            record["id"]
+            for record in records
+            if record["kind"] == "food" and role_symbol in record["roles"]
+        )
+        keep.update(
+            ("food", item_id) for item_id in rng.sample(ids, min(per_role, len(ids)))
+        )
+    return [
+        record
+        for record in records
+        if record["kind"] == "beverage"
+        or (record["kind"] == "food" and ("food", record["id"]) in keep)
+    ]
+
+
 def run_case(
     persona_id: str,
     model: str,
     base_url: str,
     records: list[dict[str, Any]],
     catalog_text: str,
+    shown: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     prompt = prompt_for(persona_id, catalog_text)
     started = time.perf_counter()
@@ -498,7 +580,9 @@ def run_case(
     usage = {"prompt_tokens": 0, "completion_tokens": 0}
     parsed: dict[str, Any] | None = None
     try:
-        raw_response, usage = call_model(base_url, model, prompt, output_schema(records))
+        raw_response, usage = call_model(
+            base_url, model, prompt, output_schema(shown if shown is not None else records)
+        )
         parsed = parse_json_object(raw_response)
     except Exception as error:
         api_error = str(error)
@@ -582,17 +666,25 @@ def main() -> None:
     parser.add_argument("--base-url", default=DEFAULT_BASE_URL)
     parser.add_argument("--limit", type=int)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument(
+        "--catalog-size",
+        type=int,
+        help="Show only N foods per meal role (fixed random subset, same for "
+        "every person); beverages are always shown. Validation still uses the "
+        "full catalog.",
+    )
     args = parser.parse_args()
 
     records = catalog_records()
-    catalog_text = compact_catalog_text(records)
+    shown = shown_catalog(records, args.catalog_size)
+    catalog_text = compact_catalog_text(shown)
     persona_ids = list(load_personas())
     if args.limit is not None:
         persona_ids = persona_ids[: args.limit]
     cases = []
     for index, persona_id in enumerate(persona_ids, 1):
         print(f"[{index}/{len(persona_ids)}] {args.model}: {persona_id}", flush=True)
-        cases.append(run_case(persona_id, args.model, args.base_url, records, catalog_text))
+        cases.append(run_case(persona_id, args.model, args.base_url, records, catalog_text, shown))
 
     direct_cases = []
     for persona_id in persona_ids:
@@ -621,6 +713,10 @@ def main() -> None:
             "system_prompt_sha256": sha256_bytes(SYSTEM_PROMPT.encode()),
             "catalog_sha256": sha256_bytes(catalog_text.encode()),
             "catalog_records": len(records),
+            "catalog_shown_records": len(shown),
+            "catalog_size_per_role": args.catalog_size,
+            "personas_path": str(PERSONAS_PATH),
+            "personas_sha256": sha256_bytes(PERSONAS_PATH.read_bytes()),
             "selector": (
                 "LLM direct selection from complete role-specific candidate enums; "
                 "no ranking, dietary pre-filter, or recommendation tool"

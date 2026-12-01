@@ -50,7 +50,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DATASET = PROJECT_ROOT / "data" / "hard_wording_requests.json"
 RULE_RESOLVER_PATH = PROJECT_ROOT / "code" / "rule_persona_resolver.py"
 RESOLVERS = ("exact_rules", "stronger_rules", "model")
-MODELS = ("granite4:3b", "llama3.2:3b", "qwen3.5:4b")
+MODELS = ("granite4:3b", "llama3.2:1b", "llama3.2:3b", "phi4-mini:3.8b", "qwen3.5:4b")
 CATEGORIES = (
     "exact_control",
     "nickname",

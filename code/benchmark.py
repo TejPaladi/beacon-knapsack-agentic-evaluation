@@ -358,7 +358,35 @@ def valid_tool_sequence(trace: list[dict[str, Any]], persona_id: str) -> bool:
     return listed < profile < knapsack
 
 
-def agentic_case(persona_id: str, api_key: str, model: str) -> dict[str, Any]:
+def _local_modules() -> Any:
+    """Import the Ollama helpers lazily; robustness_benchmark imports this module."""
+
+    try:
+        import robustness_benchmark as local
+    except ModuleNotFoundError:
+        from code import robustness_benchmark as local
+    return local
+
+
+def ollama_turn(
+    base_url: str, model: str, messages: list[dict[str, Any]], turn: int
+) -> tuple[dict[str, Any], dict[str, Any]]:
+    """One local model turn, using the same Ollama call as Experiments 2 and 4."""
+
+    local = _local_modules()
+    response = local.ollama_chat_completion(
+        base_url, model, messages, tools=TOOLS, max_tokens=local.MAX_COMPLETION_TOKENS
+    )
+    return response, local.clean_ollama_assistant_message(response, turn)
+
+
+def agentic_case(
+    persona_id: str,
+    api_key: str | None,
+    model: str,
+    provider: str = "groq",
+    base_url: str | None = None,
+) -> dict[str, Any]:
     persona = public_persona(persona_id)
     prompt = f"Create a one-day meal plan for {persona['name']}."
     reference = run_knapsack_for_persona(persona_id)
@@ -374,14 +402,19 @@ def agentic_case(persona_id: str, api_key: str, model: str) -> dict[str, Any]:
     rate_limit_wait_seconds = 0.0
     tool_format_retries = 0
     try:
-        for _ in range(6):
-            response, retries, waited, format_retries = chat_completion_with_retry(
-                api_key, model, messages
-            )
-            rate_limit_retries += retries
-            rate_limit_wait_seconds += waited
-            tool_format_retries += format_retries
-            messages.append(clean_assistant_message(response))
+        for turn in range(6):
+            if provider == "ollama":
+                response, cleaned = ollama_turn(base_url, model, messages, turn)
+                messages.append(cleaned)
+                response = {**response, "tool_calls": cleaned.get("tool_calls")}
+            else:
+                response, retries, waited, format_retries = chat_completion_with_retry(
+                    api_key, model, messages
+                )
+                rate_limit_retries += retries
+                rate_limit_wait_seconds += waited
+                tool_format_retries += format_retries
+                messages.append(clean_assistant_message(response))
             calls = response.get("tool_calls") or []
             if not calls:
                 final_text = response.get("content")
@@ -505,6 +538,17 @@ def main() -> None:
         "--condition", choices=["direct_knapsack", "agentic_knapsack"], required=True
     )
     parser.add_argument("--model", default=os.environ.get("GROQ_MODEL", "openai/gpt-oss-20b"))
+    parser.add_argument(
+        "--provider",
+        choices=["groq", "ollama"],
+        default="groq",
+        help="groq: hosted model (needs GROQ_API_KEY). ollama: local model, no key.",
+    )
+    parser.add_argument(
+        "--base-url",
+        default="http://localhost:11434/v1",
+        help="Ollama OpenAI-compatible base URL (used only with --provider ollama).",
+    )
     parser.add_argument("--limit", type=int, default=None, help="Use only the first N personas for a smoke test.")
     parser.add_argument("--output", type=Path, default=None)
     args = parser.parse_args()
@@ -516,10 +560,9 @@ def main() -> None:
         raise ValueError("No personas selected.")
 
     api_key = None
-    if args.condition == "agentic_knapsack":
-        api_key = os.environ.get("GROQ_API_KEY")
-        if not api_key:
-            raise RuntimeError("GROQ_API_KEY is required for the agentic_knapsack condition.")
+    if args.condition == "agentic_knapsack" and args.provider == "groq":
+        # GROQ_API_KEY, or the private key file ~/.config/groq/api_key.
+        api_key = _local_modules().groq_api_key()
 
     cases = []
     for index, persona_id in enumerate(personas, start=1):
@@ -527,13 +570,32 @@ def main() -> None:
         if args.condition == "direct_knapsack":
             cases.append(direct_case(persona_id))
         else:
-            cases.append(agentic_case(persona_id, api_key, args.model))
+            cases.append(
+                agentic_case(persona_id, api_key, args.model, args.provider, args.base_url)
+            )
 
+    local = _local_modules()
+    agentic = args.condition == "agentic_knapsack"
     result = {
         "experiment": "Beacon Knapsack direct versus agentic orchestration",
         "created_at": datetime.now(timezone.utc).isoformat(),
         "condition": args.condition,
-        "model": args.model if args.condition == "agentic_knapsack" else None,
+        "model": args.model if agentic else None,
+        "provenance": {
+            "provider": args.provider if agentic else None,
+            "base_url": (
+                args.base_url if agentic and args.provider == "ollama"
+                else GROQ_URL if agentic else None
+            ),
+            "temperature": 0,
+            "max_completion_tokens": (
+                local.MAX_COMPLETION_TOKENS if agentic and args.provider == "ollama"
+                else 96 if agentic else None
+            ),
+            "max_agent_turns": 6,
+            "repository_commit": local.git_revision(EXPERIMENT_ROOT),
+            "worktree_dirty": local.git_worktree_dirty(EXPERIMENT_ROOT),
+        },
         "beacon_backend": str(beacon_backend_path()),
         "summary": summarize(args.condition, cases),
         "cases": cases,

@@ -1,0 +1,928 @@
+[1/48] qwen3.5:4b: X01-omni
+2026-11-23 01:26:51,339 Copying Food Items
+2026-11-23 01:26:51,357 Filtering dietary conditions
+2026-11-23 01:26:51,357 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[2/48] qwen3.5:4b: X02-omni
+2026-11-23 01:27:21,428 Copying Food Items
+2026-11-23 01:27:21,450 Filtering dietary conditions
+2026-11-23 01:27:21,451 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[3/48] qwen3.5:4b: X03-omni
+2026-11-23 01:27:52,097 Copying Food Items
+2026-11-23 01:27:52,119 Filtering dietary conditions
+2026-11-23 01:27:52,119 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[4/48] qwen3.5:4b: X04-omni
+2026-11-23 01:28:22,770 Copying Food Items
+2026-11-23 01:28:22,787 Filtering dietary conditions
+2026-11-23 01:28:22,787 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[5/48] qwen3.5:4b: X05-omni-gf
+2026-11-23 01:28:53,615 Copying Food Items
+2026-11-23 01:28:53,636 Filtering dietary conditions
+2026-11-23 01:28:53,636 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[6/48] qwen3.5:4b: X06-omni-gf
+2026-11-23 01:29:24,241 Copying Food Items
+2026-11-23 01:29:24,263 Filtering dietary conditions
+2026-11-23 01:29:24,263 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[7/48] qwen3.5:4b: X07-omni-gf
+2026-11-23 01:29:54,819 Copying Food Items
+2026-11-23 01:29:54,841 Filtering dietary conditions
+2026-11-23 01:29:54,841 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[8/48] qwen3.5:4b: X08-omni-gf
+2026-11-23 01:30:25,453 Copying Food Items
+2026-11-23 01:30:25,474 Filtering dietary conditions
+2026-11-23 01:30:25,475 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[9/48] qwen3.5:4b: X09-omni-dia
+2026-11-23 01:30:56,183 Copying Food Items
+2026-11-23 01:30:56,203 Filtering dietary conditions
+2026-11-23 01:30:56,204 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[10/48] qwen3.5:4b: X10-omni-dia
+2026-11-23 01:31:26,204 Copying Food Items
+2026-11-23 01:31:26,225 Filtering dietary conditions
+2026-11-23 01:31:26,226 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[11/48] qwen3.5:4b: X11-omni-dia
+2026-11-23 01:31:55,928 Copying Food Items
+2026-11-23 01:31:55,949 Filtering dietary conditions
+2026-11-23 01:31:55,949 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[12/48] qwen3.5:4b: X12-omni-dia
+2026-11-23 01:32:26,534 Copying Food Items
+2026-11-23 01:32:26,555 Filtering dietary conditions
+2026-11-23 01:32:26,555 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[13/48] qwen3.5:4b: X13-omni-dia-gf
+2026-11-23 01:32:57,116 Copying Food Items
+2026-11-23 01:32:57,137 Filtering dietary conditions
+2026-11-23 01:32:57,137 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[14/48] qwen3.5:4b: X14-omni-dia-gf
+2026-11-23 01:33:26,698 Copying Food Items
+2026-11-23 01:33:26,720 Filtering dietary conditions
+2026-11-23 01:33:26,720 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[15/48] qwen3.5:4b: X15-omni-dia-gf
+2026-11-23 01:33:56,366 Copying Food Items
+2026-11-23 01:33:56,387 Filtering dietary conditions
+2026-11-23 01:33:56,387 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[16/48] qwen3.5:4b: X16-omni-dia-gf
+2026-11-23 01:34:27,201 Copying Food Items
+2026-11-23 01:34:27,223 Filtering dietary conditions
+2026-11-23 01:34:27,223 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[17/48] qwen3.5:4b: X17-vegt
+2026-11-23 01:34:57,754 Copying Food Items
+2026-11-23 01:34:57,774 Filtering dietary conditions
+2026-11-23 01:34:57,774 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[18/48] qwen3.5:4b: X18-vegt
+2026-11-23 01:35:28,200 Copying Food Items
+2026-11-23 01:35:28,222 Filtering dietary conditions
+2026-11-23 01:35:28,222 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[19/48] qwen3.5:4b: X19-vegt
+2026-11-23 01:35:58,713 Copying Food Items
+2026-11-23 01:35:58,733 Filtering dietary conditions
+2026-11-23 01:35:58,733 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[20/48] qwen3.5:4b: X20-vegt
+2026-11-23 01:36:29,198 Copying Food Items
+2026-11-23 01:36:29,243 Filtering dietary conditions
+2026-11-23 01:36:29,243 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[21/48] qwen3.5:4b: X21-vegt-gf
+2026-11-23 01:36:59,636 Copying Food Items
+2026-11-23 01:36:59,658 Filtering dietary conditions
+2026-11-23 01:36:59,658 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[22/48] qwen3.5:4b: X22-vegt-gf
+2026-11-23 01:37:30,112 Copying Food Items
+2026-11-23 01:37:30,133 Filtering dietary conditions
+2026-11-23 01:37:30,133 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[23/48] qwen3.5:4b: X23-vegt-gf
+2026-11-23 01:38:00,561 Copying Food Items
+2026-11-23 01:38:00,583 Filtering dietary conditions
+2026-11-23 01:38:00,583 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[24/48] qwen3.5:4b: X24-vegt-gf
+2026-11-23 01:38:31,036 Copying Food Items
+2026-11-23 01:38:31,058 Filtering dietary conditions
+2026-11-23 01:38:31,058 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[25/48] qwen3.5:4b: X25-vegt-dia
+2026-11-23 01:39:01,907 Copying Food Items
+2026-11-23 01:39:01,928 Filtering dietary conditions
+2026-11-23 01:39:01,929 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[26/48] qwen3.5:4b: X26-vegt-dia
+2026-11-23 01:39:32,309 Copying Food Items
+2026-11-23 01:39:32,329 Filtering dietary conditions
+2026-11-23 01:39:32,329 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[27/48] qwen3.5:4b: X27-vegt-dia
+2026-11-23 01:40:02,786 Copying Food Items
+2026-11-23 01:40:02,807 Filtering dietary conditions
+2026-11-23 01:40:02,807 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[28/48] qwen3.5:4b: X28-vegt-dia
+2026-11-23 01:40:33,183 Copying Food Items
+2026-11-23 01:40:33,204 Filtering dietary conditions
+2026-11-23 01:40:33,204 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[29/48] qwen3.5:4b: X29-vegt-dia-gf
+2026-11-23 01:41:03,736 Copying Food Items
+2026-11-23 01:41:03,755 Filtering dietary conditions
+2026-11-23 01:41:03,755 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[30/48] qwen3.5:4b: X30-vegt-dia-gf
+2026-11-23 01:41:33,130 Copying Food Items
+2026-11-23 01:41:33,151 Filtering dietary conditions
+2026-11-23 01:41:33,151 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[31/48] qwen3.5:4b: X31-vegt-dia-gf
+2026-11-23 01:42:02,571 Copying Food Items
+2026-11-23 01:42:02,592 Filtering dietary conditions
+2026-11-23 01:42:02,592 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[32/48] qwen3.5:4b: X32-vegt-dia-gf
+2026-11-23 01:42:31,955 Copying Food Items
+2026-11-23 01:42:31,977 Filtering dietary conditions
+2026-11-23 01:42:31,977 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[33/48] qwen3.5:4b: X33-vegan
+2026-11-23 01:43:02,394 Copying Food Items
+2026-11-23 01:43:02,415 Filtering dietary conditions
+2026-11-23 01:43:02,415 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[34/48] qwen3.5:4b: X34-vegan
+2026-11-23 01:43:32,906 Copying Food Items
+2026-11-23 01:43:32,928 Filtering dietary conditions
+2026-11-23 01:43:32,928 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[35/48] qwen3.5:4b: X35-vegan
+2026-11-23 01:44:03,723 Copying Food Items
+2026-11-23 01:44:03,743 Filtering dietary conditions
+2026-11-23 01:44:03,743 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[36/48] qwen3.5:4b: X36-vegan
+2026-11-23 01:44:34,244 Copying Food Items
+2026-11-23 01:44:34,265 Filtering dietary conditions
+2026-11-23 01:44:34,265 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[37/48] qwen3.5:4b: X37-vegan-gf
+2026-11-23 01:45:04,930 Copying Food Items
+2026-11-23 01:45:04,951 Filtering dietary conditions
+2026-11-23 01:45:04,951 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[38/48] qwen3.5:4b: X38-vegan-gf
+2026-11-23 01:45:35,340 Copying Food Items
+2026-11-23 01:45:35,362 Filtering dietary conditions
+2026-11-23 01:45:35,362 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[39/48] qwen3.5:4b: X39-vegan-gf
+2026-11-23 01:46:05,768 Copying Food Items
+2026-11-23 01:46:05,789 Filtering dietary conditions
+2026-11-23 01:46:05,789 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[40/48] qwen3.5:4b: X40-vegan-gf
+2026-11-23 01:46:35,235 Copying Food Items
+2026-11-23 01:46:35,255 Filtering dietary conditions
+2026-11-23 01:46:35,256 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[41/48] qwen3.5:4b: X41-vegan-dia
+2026-11-23 01:47:05,765 Copying Food Items
+2026-11-23 01:47:05,782 Filtering dietary conditions
+2026-11-23 01:47:05,782 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[42/48] qwen3.5:4b: X42-vegan-dia
+2026-11-23 01:47:36,214 Copying Food Items
+2026-11-23 01:47:36,235 Filtering dietary conditions
+2026-11-23 01:47:36,235 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[43/48] qwen3.5:4b: X43-vegan-dia
+2026-11-23 01:48:06,837 Copying Food Items
+2026-11-23 01:48:06,859 Filtering dietary conditions
+2026-11-23 01:48:06,859 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[44/48] qwen3.5:4b: X44-vegan-dia
+2026-11-23 01:48:37,646 Copying Food Items
+2026-11-23 01:48:37,668 Filtering dietary conditions
+2026-11-23 01:48:37,668 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[45/48] qwen3.5:4b: X45-vegan-dia-gf
+2026-11-23 01:49:08,457 Copying Food Items
+2026-11-23 01:49:08,479 Filtering dietary conditions
+2026-11-23 01:49:08,479 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[46/48] qwen3.5:4b: X46-vegan-dia-gf
+2026-11-23 01:49:37,845 Copying Food Items
+2026-11-23 01:49:37,867 Filtering dietary conditions
+2026-11-23 01:49:37,867 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[47/48] qwen3.5:4b: X47-vegan-dia-gf
+2026-11-23 01:50:07,269 Copying Food Items
+2026-11-23 01:50:07,290 Filtering dietary conditions
+2026-11-23 01:50:07,290 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+[48/48] qwen3.5:4b: X48-vegan-dia-gf
+2026-11-23 01:50:36,783 Copying Food Items
+2026-11-23 01:50:36,804 Filtering dietary conditions
+2026-11-23 01:50:36,804 Filtering foods
+2026-11-23 01:50:36,923 Copying Food Items
+2026-11-23 01:50:36,936 Filtering dietary conditions
+2026-11-23 01:50:36,936 Filtering foods
+2026-11-23 01:50:37,340 Copying Food Items
+2026-11-23 01:50:37,353 Filtering dietary conditions
+2026-11-23 01:50:37,353 Filtering foods
+2026-11-23 01:50:37,756 Copying Food Items
+2026-11-23 01:50:37,769 Filtering dietary conditions
+2026-11-23 01:50:37,769 Filtering foods
+2026-11-23 01:50:38,176 Copying Food Items
+2026-11-23 01:50:38,189 Filtering dietary conditions
+2026-11-23 01:50:38,189 Filtering foods
+2026-11-23 01:50:38,596 Copying Food Items
+2026-11-23 01:50:38,623 Filtering dietary conditions
+2026-11-23 01:50:38,623 Filtering foods
+2026-11-23 01:50:38,959 Copying Food Items
+2026-11-23 01:50:38,972 Filtering dietary conditions
+2026-11-23 01:50:38,972 Filtering foods
+2026-11-23 01:50:39,313 Copying Food Items
+2026-11-23 01:50:39,327 Filtering dietary conditions
+2026-11-23 01:50:39,327 Filtering foods
+2026-11-23 01:50:39,668 Copying Food Items
+2026-11-23 01:50:39,682 Filtering dietary conditions
+2026-11-23 01:50:39,682 Filtering foods
+2026-11-23 01:50:40,024 Copying Food Items
+2026-11-23 01:50:40,037 Filtering dietary conditions
+2026-11-23 01:50:40,037 Filtering foods
+2026-11-23 01:50:40,378 Copying Food Items
+2026-11-23 01:50:40,391 Filtering dietary conditions
+2026-11-23 01:50:40,391 Filtering foods
+2026-11-23 01:50:40,735 Copying Food Items
+2026-11-23 01:50:40,748 Filtering dietary conditions
+2026-11-23 01:50:40,748 Filtering foods
+2026-11-23 01:50:41,091 Copying Food Items
+2026-11-23 01:50:41,105 Filtering dietary conditions
+2026-11-23 01:50:41,105 Filtering foods
+2026-11-23 01:50:41,451 Copying Food Items
+2026-11-23 01:50:41,465 Filtering dietary conditions
+2026-11-23 01:50:41,465 Filtering foods
+2026-11-23 01:50:41,770 Copying Food Items
+2026-11-23 01:50:41,783 Filtering dietary conditions
+2026-11-23 01:50:41,783 Filtering foods
+2026-11-23 01:50:42,091 Copying Food Items
+2026-11-23 01:50:42,104 Filtering dietary conditions
+2026-11-23 01:50:42,104 Filtering foods
+2026-11-23 01:50:42,413 Copying Food Items
+2026-11-23 01:50:42,426 Filtering dietary conditions
+2026-11-23 01:50:42,426 Filtering foods
+2026-11-23 01:50:42,736 Copying Food Items
+2026-11-23 01:50:42,750 Filtering dietary conditions
+2026-11-23 01:50:42,750 Filtering foods
+2026-11-23 01:50:42,952 Copying Food Items
+2026-11-23 01:50:42,966 Filtering dietary conditions
+2026-11-23 01:50:42,966 Filtering foods
+2026-11-23 01:50:43,171 Copying Food Items
+2026-11-23 01:50:43,185 Filtering dietary conditions
+2026-11-23 01:50:43,185 Filtering foods
+2026-11-23 01:50:43,387 Copying Food Items
+2026-11-23 01:50:43,401 Filtering dietary conditions
+2026-11-23 01:50:43,401 Filtering foods
+2026-11-23 01:50:43,604 Copying Food Items
+2026-11-23 01:50:43,617 Filtering dietary conditions
+2026-11-23 01:50:43,617 Filtering foods
+2026-11-23 01:50:43,793 Copying Food Items
+2026-11-23 01:50:43,806 Filtering dietary conditions
+2026-11-23 01:50:43,806 Filtering foods
+2026-11-23 01:50:43,982 Copying Food Items
+2026-11-23 01:50:43,996 Filtering dietary conditions
+2026-11-23 01:50:43,996 Filtering foods
+2026-11-23 01:50:44,174 Copying Food Items
+2026-11-23 01:50:44,187 Filtering dietary conditions
+2026-11-23 01:50:44,187 Filtering foods
+2026-11-23 01:50:44,365 Copying Food Items
+2026-11-23 01:50:44,378 Filtering dietary conditions
+2026-11-23 01:50:44,378 Filtering foods
+2026-11-23 01:50:44,546 Copying Food Items
+2026-11-23 01:50:44,559 Filtering dietary conditions
+2026-11-23 01:50:44,559 Filtering foods
+2026-11-23 01:50:44,727 Copying Food Items
+2026-11-23 01:50:44,740 Filtering dietary conditions
+2026-11-23 01:50:44,740 Filtering foods
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded2026-11-23 01:50:44,909 Copying Food Items
+2026-11-23 01:50:44,922 Filtering dietary conditions
+2026-11-23 01:50:44,922 Filtering foods
+2026-11-23 01:50:45,091 Copying Food Items
+2026-11-23 01:50:45,104 Filtering dietary conditions
+2026-11-23 01:50:45,104 Filtering foods
+2026-11-23 01:50:45,259 Copying Food Items
+2026-11-23 01:50:45,273 Filtering dietary conditions
+2026-11-23 01:50:45,273 Filtering foods
+2026-11-23 01:50:45,428 Copying Food Items
+2026-11-23 01:50:45,441 Filtering dietary conditions
+2026-11-23 01:50:45,441 Filtering foods
+2026-11-23 01:50:45,596 Copying Food Items
+2026-11-23 01:50:45,610 Filtering dietary conditions
+2026-11-23 01:50:45,610 Filtering foods
+2026-11-23 01:50:45,765 Copying Food Items
+2026-11-23 01:50:45,778 Filtering dietary conditions
+2026-11-23 01:50:45,778 Filtering foods
+2026-11-23 01:50:45,907 Copying Food Items
+2026-11-23 01:50:45,920 Filtering dietary conditions
+2026-11-23 01:50:45,920 Filtering foods
+2026-11-23 01:50:46,050 Copying Food Items
+2026-11-23 01:50:46,063 Filtering dietary conditions
+2026-11-23 01:50:46,063 Filtering foods
+2026-11-23 01:50:46,193 Copying Food Items
+2026-11-23 01:50:46,206 Filtering dietary conditions
+2026-11-23 01:50:46,206 Filtering foods
+2026-11-23 01:50:46,336 Copying Food Items
+2026-11-23 01:50:46,349 Filtering dietary conditions
+2026-11-23 01:50:46,349 Filtering foods
+2026-11-23 01:50:46,480 Copying Food Items
+2026-11-23 01:50:46,507 Filtering dietary conditions
+2026-11-23 01:50:46,507 Filtering foods
+2026-11-23 01:50:46,638 Copying Food Items
+2026-11-23 01:50:46,651 Filtering dietary conditions
+2026-11-23 01:50:46,651 Filtering foods
+2026-11-23 01:50:46,782 Copying Food Items
+2026-11-23 01:50:46,795 Filtering dietary conditions
+2026-11-23 01:50:46,795 Filtering foods
+2026-11-23 01:50:46,926 Copying Food Items
+2026-11-23 01:50:46,940 Filtering dietary conditions
+2026-11-23 01:50:46,940 Filtering foods
+2026-11-23 01:50:47,060 Copying Food Items
+2026-11-23 01:50:47,073 Filtering dietary conditions
+2026-11-23 01:50:47,073 Filtering foods
+2026-11-23 01:50:47,193 Copying Food Items
+2026-11-23 01:50:47,206 Filtering dietary conditions
+2026-11-23 01:50:47,206 Filtering foods
+2026-11-23 01:50:47,327 Copying Food Items
+2026-11-23 01:50:47,340 Filtering dietary conditions
+2026-11-23 01:50:47,340 Filtering foods
+2026-11-23 01:50:47,460 Copying Food Items
+2026-11-23 01:50:47,473 Filtering dietary conditions
+2026-11-23 01:50:47,473 Filtering foods
+2026-11-23 01:50:47,594 Copying Food Items
+2026-11-23 01:50:47,607 Filtering dietary conditions
+2026-11-23 01:50:47,607 Filtering foods
+2026-11-23 01:50:47,727 Copying Food Items
+2026-11-23 01:50:47,740 Filtering dietary conditions
+2026-11-23 01:50:47,740 Filtering foods
+2026-11-23 01:50:47,860 Copying Food Items
+2026-11-23 01:50:47,873 Filtering dietary conditions
+2026-11-23 01:50:47,873 Filtering foods
+
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+Constraint Coverage Calculator Locked and Loaded
+Nutritional Constraint Calculator Locked and Loaded
+{
+  "cases": 48,
+  "safe_valid_plans": 24,
+  "format_and_catalog_valid": 48,
+  "hard_constraint_adherent": 24,
+  "hard_constraint_violations": 26,
+  "exact_knapsack_matches": 0,
+  "mean_duplicate_food_count": 0.0,
+  "mean_legacy_goodness": 0.9783950833333334,
+  "mean_beacon_quality": 0.4242976041666667,
+  "mean_nutrition_fit": 0.6007869375,
+  "mean_latency_ms": 30165.545867187462,
+  "total_prompt_tokens": 192335,
+  "total_completion_tokens": 6541
+}
+Saved: results/recommendation_source_catalog20/llm_only__qwen3_5_4b.json

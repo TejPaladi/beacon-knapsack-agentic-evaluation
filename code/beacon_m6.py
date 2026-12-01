@@ -20,7 +20,11 @@ from typing import Any
 
 
 EXPERIMENT_ROOT = Path(__file__).resolve().parents[1]
-PERSONAS_PATH = EXPERIMENT_ROOT / "data" / "personas.json"
+# BEACON_PERSONAS selects another persona file (for example the extended
+# food-selection set); the default is the six original Beacon personas.
+PERSONAS_PATH = Path(
+    os.environ.get("BEACON_PERSONAS") or EXPERIMENT_ROOT / "data" / "personas.json"
+)
 EVALUATION_DATE = datetime(2026, 1, 5)
 
 

@@ -60,6 +60,21 @@ def direct_summary(result: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def distinct_plans(cases: list[dict[str, Any]]) -> int:
+    """Count different plans across personas; 1 means one plan for everyone."""
+
+    return len(
+        {
+            tuple(
+                (meal["meal_name"], item["role"], item["item_id"])
+                for meal in case["plan"]["meals"]
+                for item in meal["items"]
+            )
+            for case in cases
+        }
+    )
+
+
 def safe_only_quality(result: dict[str, Any]) -> float | None:
     safe_cases = [case for case in result["llm_only_cases"] if case["case_pass"]]
     if not safe_cases:
@@ -86,9 +101,9 @@ def main() -> None:
         "",
         "All conditions use the same six fictional Beacon personas and the same role-eligible local catalog. Knapsack receives the stored profile and selects a one-day plan. Each LLM receives the profile and complete compact catalog, then directly selects catalog IDs without a recommendation tool or dietary pre-filter. A JSON schema enforces only requested role and catalog membership; deterministic validation and Beacon metrics run after selection.",
         "",
-        "| Selector | Safe valid plans | Hard violations | Exact Knapsack matches | Mean goodness | Quality, all cases | Quality, safe cases only | Mean nutrition fit | Mean repeated foods | Mean latency (ms) | Prompt + completion tokens |",
-        "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
-        f"| Beacon Knapsack | {direct['safe']}/6 | {direct['violations']} | 6/6 (reference) | {fmt(direct['goodness'])} | {fmt(direct['quality'])} | {fmt(direct['safe_quality'])} | {fmt(direct['nutrition'])} | {direct['duplicates']:.1f} | {direct['latency']:.1f} | 0 |",
+        "| Selector | Safe valid plans | Hard violations | Different plans for 6 personas | Exact Knapsack matches | Mean goodness | Quality, all cases | Quality, safe cases only | Mean nutrition fit | Mean repeated foods | Mean latency (ms) | Prompt + completion tokens |",
+        "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+        f"| Beacon Knapsack | {direct['safe']}/6 | {direct['violations']} | {distinct_plans(results[0]['direct_knapsack_cases'])} | 6/6 (reference) | {fmt(direct['goodness'])} | {fmt(direct['quality'])} | {fmt(direct['safe_quality'])} | {fmt(direct['nutrition'])} | {direct['duplicates']:.1f} | {direct['latency']:.1f} | 0 |",
     ]
     for result in sorted(results, key=lambda item: item["provenance"]["model"]):
         summary = result["summary"]
@@ -96,6 +111,7 @@ def main() -> None:
         lines.append(
             f"| LLM-only `{result['provenance']['model']}` | "
             f"{summary['safe_valid_plans']}/6 | {summary['hard_constraint_violations']} | "
+            f"{distinct_plans(result['llm_only_cases'])} | "
             f"{summary['exact_knapsack_matches']}/6 | {fmt(summary['mean_legacy_goodness'])} | "
             f"{fmt(summary['mean_beacon_quality'])} | {fmt(safe_only_quality(result))} | "
             f"{fmt(summary['mean_nutrition_fit'])} | "
@@ -137,14 +153,16 @@ def main() -> None:
             "",
             "## Interpretation",
             "",
-            "- Knapsack is the only deterministic selector in this comparison and is the six-person reference, not ground truth for the uniquely best meal.",
-            "- Granite produced six dietary-adherent plans but lower mean quality and nutrition fit than Knapsack, with repeated foods.",
-            "- Llama produced no repeated foods and slightly higher mean nutrition fit, but violated diabetes or vegetarian constraints in three personas. Beacon assigns zero overall quality to unsafe plans, lowering its all-case mean to 0.453. Its three safe plans average 0.906 quality, so the evidence does not support claiming that Knapsack has the highest conditional meal quality.",
-            "- The safe-only Llama result is based on three selected cases and must be read together with its 3/6 safety rate; it is not evidence that Llama is a better selector overall.",
+            "- Knapsack is the only deterministic selector in this comparison and is the six-person reference, not ground truth for the uniquely best meal. Its plan changes with the stored dietary conditions: personas with the same conditions receive the same plan.",
+            "- Granite and Llama each returned one identical plan for all six personas, so neither adapted its selection to the stored profile. Granite's single plan happens to satisfy every persona's hard conditions; its 6/6 safety is therefore not evidence that it read those conditions. It repeats foods and has lower mean quality and nutrition fit than Knapsack.",
+            "- Llama's single plan contains a meat item and two items that are not low-sugar, so it violates the conditions of both vegetarians and the persona with diabetes. Its safe-only quality of 0.906 is that same plan scored for the three personas it does not conflict with; it is not evidence that Llama selects better meals.",
+            "- Qwen is the only LLM whose plans change with the profile: it returned six different plans and split the personas into two groups. The three who avoid or exclude meat (Jessica, Becca, Dylan) received plans built around avocado toast, red beans and rice, and vegetable bowls; the other three received shrimp and grits (Earl also received salmon). Its two violations are the same item, Dunkin' Avocado Toast, given to both vegetarians. Its four safe plans average higher Beacon quality than Knapsack's plans for the same four personas (0.893 versus 0.846; higher for three of the four), so personalization by the strongest model is real but did not keep every hard condition.",
+            "- Catalog flags: the evaluator and Knapsack both use the catalog's dietary flags, which every model also saw. Two flags involved in violations look questionable: Dunkin' Snackin' Bacon is flagged as both meat and vegan, and Dunkin' Avocado Toast is flagged as meat.",
             "- Nutrition fit alone is not a safety metric: a plan can approach numeric nutrient goals while violating a stored dietary condition.",
             "- Zero exact matches means the LLMs selected different plans; it does not by itself mean those plans were invalid.",
+            "- Timing: Granite and Llama were run first; Qwen was added later in a separate session. Rerunning Granite and Llama in that session reproduced byte-identical responses but took roughly three times longer than the times shown, so Qwen's latency is not directly comparable with theirs.",
             "",
-            "These are Beacon's own system metrics, which were designed alongside its deterministic methods; they are not independent human judgments and may favor Knapsack's design objectives. This is a one-run, six-person simulated comparison with two small local models. It supports a preliminary architecture finding, not a clinical or population-level recommendation claim.",
+            "These are Beacon's own system metrics, which were designed alongside its deterministic methods; they are not independent human judgments and may favor Knapsack's design objectives. This is a one-run, six-person simulated comparison with three small local models. It supports a preliminary architecture finding, not a clinical or population-level recommendation claim.",
         ]
     )
     args.output.parent.mkdir(parents=True, exist_ok=True)

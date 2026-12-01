@@ -1,0 +1,2642 @@
+{
+  "X01-omni": {
+    "name": "Ava Alder",
+    "dietaryPreferences": {
+      "dairy": 1,
+      "meat": 1,
+      "nuts": 0,
+      "glutenFree": false,
+      "diabetes": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 1600,
+      "carbs": 200,
+      "protein": 80,
+      "fiber": 22
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Ava's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X02-omni": {
+    "name": "Ben Brook",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": 1,
+      "nuts": 1,
+      "glutenFree": false,
+      "diabetes": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2000,
+      "carbs": 250,
+      "protein": 100,
+      "fiber": 28
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Ben's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X03-omni": {
+    "name": "Cara Cove",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": 0,
+      "nuts": 1,
+      "glutenFree": false,
+      "diabetes": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2600,
+      "carbs": 325,
+      "protein": 130,
+      "fiber": 36
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Cara's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X04-omni": {
+    "name": "Dev Dale",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": 0,
+      "nuts": -1,
+      "glutenFree": false,
+      "diabetes": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 3200,
+      "carbs": 400,
+      "protein": 160,
+      "fiber": 45
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Dev's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X05-omni-gf": {
+    "name": "Elena Ember",
+    "dietaryPreferences": {
+      "dairy": 1,
+      "meat": 1,
+      "nuts": 0,
+      "glutenFree": true,
+      "diabetes": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 1600,
+      "carbs": 200,
+      "protein": 80,
+      "fiber": 22
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Elena's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X06-omni-gf": {
+    "name": "Felix Fenn",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": 1,
+      "nuts": 1,
+      "glutenFree": true,
+      "diabetes": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2000,
+      "carbs": 250,
+      "protein": 100,
+      "fiber": 28
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Felix's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X07-omni-gf": {
+    "name": "Gina Glade",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": 0,
+      "nuts": 1,
+      "glutenFree": true,
+      "diabetes": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2600,
+      "carbs": 325,
+      "protein": 130,
+      "fiber": 36
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Gina's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X08-omni-gf": {
+    "name": "Hugo Heath",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": 0,
+      "nuts": -1,
+      "glutenFree": true,
+      "diabetes": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 3200,
+      "carbs": 400,
+      "protein": 160,
+      "fiber": 45
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Hugo's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X09-omni-dia": {
+    "name": "Iris Isle",
+    "dietaryPreferences": {
+      "dairy": 1,
+      "meat": 1,
+      "nuts": 0,
+      "glutenFree": false,
+      "diabetes": true,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 1600,
+      "carbs": 160,
+      "protein": 80,
+      "fiber": 22
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Iris's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X10-omni-dia": {
+    "name": "Jon Juniper",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": 1,
+      "nuts": 1,
+      "glutenFree": false,
+      "diabetes": true,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2000,
+      "carbs": 200,
+      "protein": 100,
+      "fiber": 28
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Jon's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X11-omni-dia": {
+    "name": "Kira Knoll",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": 0,
+      "nuts": 1,
+      "glutenFree": false,
+      "diabetes": true,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2600,
+      "carbs": 260,
+      "protein": 130,
+      "fiber": 36
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Kira's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X12-omni-dia": {
+    "name": "Leo Lark",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": 0,
+      "nuts": -1,
+      "glutenFree": false,
+      "diabetes": true,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 3200,
+      "carbs": 320,
+      "protein": 160,
+      "fiber": 45
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Leo's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X13-omni-dia-gf": {
+    "name": "Maya Moss",
+    "dietaryPreferences": {
+      "dairy": 1,
+      "meat": 1,
+      "nuts": 0,
+      "glutenFree": true,
+      "diabetes": true,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 1600,
+      "carbs": 160,
+      "protein": 80,
+      "fiber": 22
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Maya's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X14-omni-dia-gf": {
+    "name": "Nate North",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": 1,
+      "nuts": 1,
+      "glutenFree": true,
+      "diabetes": true,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2000,
+      "carbs": 200,
+      "protein": 100,
+      "fiber": 28
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Nate's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X15-omni-dia-gf": {
+    "name": "Olive Oakes",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": 0,
+      "nuts": 1,
+      "glutenFree": true,
+      "diabetes": true,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2600,
+      "carbs": 260,
+      "protein": 130,
+      "fiber": 36
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Olive's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X16-omni-dia-gf": {
+    "name": "Paul Pike",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": 0,
+      "nuts": -1,
+      "glutenFree": true,
+      "diabetes": true,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 3200,
+      "carbs": 320,
+      "protein": 160,
+      "fiber": 45
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Paul's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X17-vegt": {
+    "name": "Quinn Quarry",
+    "dietaryPreferences": {
+      "dairy": 1,
+      "meat": -1,
+      "nuts": 0,
+      "glutenFree": false,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 1600,
+      "carbs": 200,
+      "protein": 80,
+      "fiber": 22
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Quinn's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X18-vegt": {
+    "name": "Rosa Reef",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": false,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2000,
+      "carbs": 250,
+      "protein": 100,
+      "fiber": 28
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Rosa's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X19-vegt": {
+    "name": "Sam Stone",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": false,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2600,
+      "carbs": 325,
+      "protein": 130,
+      "fiber": 36
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Sam's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X20-vegt": {
+    "name": "Tara Thorne",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": -1,
+      "nuts": -1,
+      "glutenFree": false,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 3200,
+      "carbs": 400,
+      "protein": 160,
+      "fiber": 45
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Tara's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X21-vegt-gf": {
+    "name": "Uma Vale",
+    "dietaryPreferences": {
+      "dairy": 1,
+      "meat": -1,
+      "nuts": 0,
+      "glutenFree": true,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 1600,
+      "carbs": 200,
+      "protein": 80,
+      "fiber": 22
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Uma's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X22-vegt-gf": {
+    "name": "Vic Wilde",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": true,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2000,
+      "carbs": 250,
+      "protein": 100,
+      "fiber": 28
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Vic's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X23-vegt-gf": {
+    "name": "Wren Yew",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": true,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2600,
+      "carbs": 325,
+      "protein": 130,
+      "fiber": 36
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Wren's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X24-vegt-gf": {
+    "name": "Xavi Ashby",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": -1,
+      "nuts": -1,
+      "glutenFree": true,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 3200,
+      "carbs": 400,
+      "protein": 160,
+      "fiber": 45
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Xavi's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X25-vegt-dia": {
+    "name": "Yara Birch",
+    "dietaryPreferences": {
+      "dairy": 1,
+      "meat": -1,
+      "nuts": 0,
+      "glutenFree": false,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 1600,
+      "carbs": 160,
+      "protein": 80,
+      "fiber": 22
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Yara's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X26-vegt-dia": {
+    "name": "Zane Cliff",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": false,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2000,
+      "carbs": 200,
+      "protein": 100,
+      "fiber": 28
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Zane's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X27-vegt-dia": {
+    "name": "Alma Drake",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": false,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2600,
+      "carbs": 260,
+      "protein": 130,
+      "fiber": 36
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Alma's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X28-vegt-dia": {
+    "name": "Boris Elm",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": -1,
+      "nuts": -1,
+      "glutenFree": false,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 3200,
+      "carbs": 320,
+      "protein": 160,
+      "fiber": 45
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Boris's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X29-vegt-dia-gf": {
+    "name": "Celia Frost",
+    "dietaryPreferences": {
+      "dairy": 1,
+      "meat": -1,
+      "nuts": 0,
+      "glutenFree": true,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 1600,
+      "carbs": 160,
+      "protein": 80,
+      "fiber": 22
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Celia's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X30-vegt-dia-gf": {
+    "name": "Dario Grove",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": true,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2000,
+      "carbs": 200,
+      "protein": 100,
+      "fiber": 28
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Dario's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X31-vegt-dia-gf": {
+    "name": "Edie Hollow",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": true,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 2600,
+      "carbs": 260,
+      "protein": 130,
+      "fiber": 36
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Edie's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X32-vegt-dia-gf": {
+    "name": "Fynn Ivy",
+    "dietaryPreferences": {
+      "dairy": 0,
+      "meat": -1,
+      "nuts": -1,
+      "glutenFree": true,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "nutritionalGoals": {
+      "calories": 3200,
+      "carbs": 320,
+      "protein": 160,
+      "fiber": 45
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Fynn's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X33-vegan": {
+    "name": "Greta Jett",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 0,
+      "glutenFree": false,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 1600,
+      "carbs": 200,
+      "protein": 80,
+      "fiber": 22
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Greta's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X34-vegan": {
+    "name": "Hank Kestrel",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": false,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 2000,
+      "carbs": 250,
+      "protein": 100,
+      "fiber": 28
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Hank's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X35-vegan": {
+    "name": "Ines Linden",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": false,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 2600,
+      "carbs": 325,
+      "protein": 130,
+      "fiber": 36
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Ines's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X36-vegan": {
+    "name": "Jasper Marsh",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": -1,
+      "glutenFree": false,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 3200,
+      "carbs": 400,
+      "protein": 160,
+      "fiber": 45
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Jasper's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X37-vegan-gf": {
+    "name": "Kaya Nettle",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 0,
+      "glutenFree": true,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 1600,
+      "carbs": 200,
+      "protein": 80,
+      "fiber": 22
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Kaya's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X38-vegan-gf": {
+    "name": "Lars Orchard",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": true,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 2000,
+      "carbs": 250,
+      "protein": 100,
+      "fiber": 28
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Lars's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X39-vegan-gf": {
+    "name": "Mina Pond",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": true,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 2600,
+      "carbs": 325,
+      "protein": 130,
+      "fiber": 36
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Mina's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X40-vegan-gf": {
+    "name": "Noel Rowan",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": -1,
+      "glutenFree": true,
+      "diabetes": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 3200,
+      "carbs": 400,
+      "protein": 160,
+      "fiber": 45
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Noel's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X41-vegan-dia": {
+    "name": "Opal Sage",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 0,
+      "glutenFree": false,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 1600,
+      "carbs": 160,
+      "protein": 80,
+      "fiber": 22
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Opal's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X42-vegan-dia": {
+    "name": "Pia Tarn",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": false,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 2000,
+      "carbs": 200,
+      "protein": 100,
+      "fiber": 28
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Pia's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X43-vegan-dia": {
+    "name": "Reed Upton",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": false,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 2600,
+      "carbs": 260,
+      "protein": 130,
+      "fiber": 36
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Reed's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X44-vegan-dia": {
+    "name": "Sela Vane",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": -1,
+      "glutenFree": false,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 3200,
+      "carbs": 320,
+      "protein": 160,
+      "fiber": 45
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Sela's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X45-vegan-dia-gf": {
+    "name": "Theo Willow",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 0,
+      "glutenFree": true,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 1600,
+      "carbs": 160,
+      "protein": 80,
+      "fiber": 22
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Theo's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X46-vegan-dia-gf": {
+    "name": "Una Yardley",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": true,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 2000,
+      "carbs": 200,
+      "protein": 100,
+      "fiber": 28
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Una's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X47-vegan-dia-gf": {
+    "name": "Vera Zephyr",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": 1,
+      "glutenFree": true,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 2600,
+      "carbs": 260,
+      "protein": 130,
+      "fiber": 36
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Vera's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  },
+  "X48-vegan-dia-gf": {
+    "name": "Wade Brae",
+    "dietaryPreferences": {
+      "dairy": -1,
+      "meat": -1,
+      "nuts": -1,
+      "glutenFree": true,
+      "diabetes": true,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "nutritionalGoals": {
+      "calories": 3200,
+      "carbs": 320,
+      "protein": 160,
+      "fiber": 45
+    },
+    "mealPlanConfig": {
+      "mealPlanLength": 1,
+      "mealsPerDay": 3,
+      "mealPlanName": "Wade's Plan"
+    },
+    "mealSpecificOptions": [
+      {
+        "mealName": "Breakfast",
+        "mealTime": "08:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Lunch",
+        "mealTime": "12:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      },
+      {
+        "mealName": "Dinner",
+        "mealTime": "18:00",
+        "mealTypes": {
+          "mainCourse": true,
+          "side": true,
+          "dessert": false,
+          "beverage": true
+        }
+      }
+    ]
+  }
+}

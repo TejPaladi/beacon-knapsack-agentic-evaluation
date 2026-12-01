@@ -933,6 +933,7 @@ class LocalEvaluationTests(unittest.TestCase):
                 "phi4-mini:3.8b",
                 "qwen3.5:4b",
                 "granite4:3b",
+                "openai/gpt-oss-20b",
             ),
         )
 

@@ -10,6 +10,8 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
+import re
 import subprocess
 import time
 import urllib.error
@@ -42,7 +44,18 @@ SUPPORTED_MODELS = (
     "phi4-mini:3.8b",
     "qwen3.5:4b",
     "granite4:3b",
+    "openai/gpt-oss-20b",
 )
+# Hosted model: pass --base-url GROQ_BASE_URL. The key is read from GROQ_API_KEY
+# or ~/.config/groq/api_key and is never written to a result.
+GROQ_BASE_URL = "https://api.groq.com/openai/v1"
+GROQ_KEY_FILE = Path.home() / ".config" / "groq" / "api_key"
+GROQ_USER_AGENT = (
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/131.0.0.0 Safari/537.36 Beacon-Knapsack-Evaluation/1.0"
+)
+GROQ_MAX_RATE_LIMIT_RETRIES = 12
 TEMPERATURE = 0
 MAX_AGENT_TURNS = 8
 # Qwen 3.5 reasons before answering; an earlier 160-token cap exhausted that
@@ -121,22 +134,67 @@ def ollama_chat_completion(
             "max_tokens": max_tokens,
         }
     ).encode("utf-8")
-    request = urllib.request.Request(
-        f"{base_url.rstrip('/')}/chat/completions",
-        data=payload,
-        headers={"Content-Type": "application/json", "Authorization": "Bearer ollama"},
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(request, timeout=timeout_seconds) as response:
-            body = json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as error:
-        detail = error.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"Ollama HTTP {error.code}: {detail[:500]}") from error
-    except urllib.error.URLError as error:
-        raise RuntimeError(f"Ollama connection error: {error.reason}") from error
+    body = post_chat_completions(base_url, payload, timeout_seconds)
     choice = body["choices"][0]
     return {**choice["message"], "finish_reason": choice.get("finish_reason")}
+
+
+def is_groq(base_url: str) -> bool:
+    return "api.groq.com" in base_url
+
+
+def groq_api_key() -> str:
+    key = os.environ.get("GROQ_API_KEY")
+    if not key and GROQ_KEY_FILE.is_file():
+        key = GROQ_KEY_FILE.read_text(encoding="utf-8").strip()
+    if not key:
+        raise RuntimeError("Set GROQ_API_KEY or save the key to ~/.config/groq/api_key.")
+    return key
+
+
+# Total seconds spent waiting on Groq rate limits in this process; reported in
+# provenance so latency can be read with and without provider waits.
+RATE_LIMIT_WAIT = {"seconds": 0.0, "retries": 0}
+
+
+def post_chat_completions(
+    base_url: str, payload: bytes, timeout_seconds: float
+) -> dict[str, Any]:
+    """POST to an OpenAI-compatible endpoint: local Ollama or hosted Groq."""
+
+    groq = is_groq(base_url)
+    headers = {"Content-Type": "application/json", "Authorization": "Bearer ollama"}
+    if groq:
+        headers["Authorization"] = f"Bearer {groq_api_key()}"
+        headers["User-Agent"] = GROQ_USER_AGENT
+    provider = "Groq" if groq else "Ollama"
+    retries = 0
+    while True:
+        request = urllib.request.Request(
+            f"{base_url.rstrip('/')}/chat/completions",
+            data=payload,
+            headers=headers,
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(request, timeout=timeout_seconds) as response:
+                return json.loads(response.read().decode("utf-8"))
+        except urllib.error.HTTPError as error:
+            detail = error.read().decode("utf-8", errors="replace")
+            if groq and error.code == 429 and retries < GROQ_MAX_RATE_LIMIT_RETRIES:
+                match = re.search(r"try again in\s+(?:(\d+)m)?([0-9.]+)s", detail, re.IGNORECASE)
+                wait = 5.0
+                if match:
+                    wait = float(match.group(1) or 0) * 60 + float(match.group(2))
+                wait = max(1.0, wait + 0.5)
+                time.sleep(wait)
+                RATE_LIMIT_WAIT["seconds"] += wait
+                RATE_LIMIT_WAIT["retries"] += 1
+                retries += 1
+                continue
+            raise RuntimeError(f"{provider} HTTP {error.code}: {detail[:500]}") from error
+        except urllib.error.URLError as error:
+            raise RuntimeError(f"{provider} connection error: {error.reason}") from error
 
 
 def clean_ollama_assistant_message(
@@ -522,6 +580,8 @@ def main() -> None:
                 else "Ollama OpenAI-compatible API"
             ),
             "base_url": args.base_url,
+            "rate_limit_wait_seconds": RATE_LIMIT_WAIT["seconds"],
+            "rate_limit_retries": RATE_LIMIT_WAIT["retries"],
             "model": args.model,
             "architecture": args.architecture,
             "temperature": TEMPERATURE,
