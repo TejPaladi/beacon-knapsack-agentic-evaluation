@@ -1,0 +1,407 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{positioning,arrows.meta,calc}
+
+\setlist{itemsep=1pt, topsep=2pt, leftmargin=1.2em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\titlespacing*{\section}{0pt}{9pt}{3pt}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\repo}{https://github.com/TejPaladi/beacon-knapsack-agentic-evaluation/blob/main}
+
+% Chart colors (categorical slots 1 and 2, a light tint of slot 1, reference grays)
+\definecolor{sone}{HTML}{2A78D6}
+\definecolor{stwo}{HTML}{EB6834}
+\definecolor{sonelight}{HTML}{9DC1EE}
+\definecolor{gridc}{HTML}{E4E3DF}
+\definecolor{inkm}{HTML}{52514E}
+\definecolor{refdark}{HTML}{8A8880}
+\definecolor{reflight}{HTML}{CFCDC6}
+\definecolor{codetint}{HTML}{E3EDFA}
+\definecolor{aitint}{HTML}{FCE6DC}
+\definecolor{usertint}{HTML}{F2EFE7}
+\definecolor{boxrule}{HTML}{C9C6BC}
+
+\pgfplotsset{
+  brief/.style={
+    ybar, width=\linewidth, height=4.3cm, ymin=0,
+    xtick=data, axis lines*=left, ymajorgrids, grid style={gridc},
+    axis line style={inkm}, tick style={draw=none},
+    tick label style={font=\scriptsize, text=inkm},
+    ylabel style={font=\scriptsize, text=inkm},
+    title style={font=\small\bfseries, align=center, yshift=9pt},
+    nodes near coords, nodes near coords style={font=\tiny, text=black},
+    legend style={font=\scriptsize, draw=none, fill=none,
+                  at={(0.5,1.0)}, anchor=south, legend columns=2,
+                  /tikz/every even column/.append style={column sep=6pt}},
+    legend image code/.code={\fill[#1] (0cm,-0.08cm) rectangle (0.25cm,0.12cm);},
+  },
+  sA/.style={fill=sone, draw=white, line width=0.6pt},
+  sL/.style={fill=sonelight, draw=white, line width=0.6pt},
+  sB/.style={fill=stwo, draw=white, line width=0.6pt},
+  rA/.style={fill=refdark, draw=white, line width=0.6pt},
+  rL/.style={fill=reflight, draw=white, line width=0.6pt},
+}
+
+\newcommand{\keybox}[1]{%
+  \begin{center}\fcolorbox{boxrule}{usertint}{\parbox{0.96\textwidth}{\vspace{3pt}#1\vspace{3pt}}}\end{center}}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Let GenAI Read the Request, Let Checked Software Choose the Food}\\[3pt]
+{\large Testing small AI models in personalized meal planning}\\[5pt]
+{\small Sai Teja Paladi \textperiodcentered{} University of South Carolina
+\textperiodcentered{} Draft for the USC Nutrition Consortium Annual Research
+Symposium, January 22, 2027}\\[1pt]
+{\small Code and full results:
+\url{https://github.com/TejPaladi/beacon-knapsack-agentic-evaluation}}
+\end{center}
+
+\keybox{\textbf{The message in one line.} For people with dietary conditions, an
+AI model is useful for understanding what a person wants, but it should not choose
+the food. Let rule-checked code build safe meal plans and let the AI choose among
+them.
+
+\smallskip
+\begin{tabularx}{\linewidth}{@{}L L@{}}
+\textbf{13 of 18} plans followed every diet rule when AI models chose the food
+(Knapsack: 6 of 6). &
+\textbf{0 unsafe} choices when AI chose among Knapsack's safe plans; the best
+model picked the best plan in \textbf{42 of 48} (word matching: 39).
+\end{tabularx}}
+
+\section*{1. The problem}
+
+AI chat assistants are increasingly asked for diet advice. For a person with
+diabetes, a vegetarian diet, or another dietary condition, a meal plan is only
+useful if it \emph{never} contains food the person should not eat. We asked: \textbf{which steps of meal
+planning can a small AI model do safely, and which should stay with code that
+checks the rules?}
+
+\section*{2. The system}
+
+\textbf{BEACON}~[1] is a meal-recommendation system developed at the University
+of South Carolina. It plans a day of meals (breakfast, lunch and dinner, each a
+main dish, a side and a drink) from a list of 139 foods. Each food is labeled for
+meat, dairy, nuts, gluten-free, vegan and low-sugar, with calories,
+carbohydrates, protein and fiber. Its \textbf{Knapsack} method is ordinary code:
+it keeps only foods that fit the person's rules and chooses the combination that
+best fits their nutrition goals. The same person always gets the same plan, and a
+separate \emph{diet check} confirms that no rule is broken.
+
+We added a small AI model to the step where people's wording varies: reading
+what the person wants.
+
+\begin{center}
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=3pt, line width=0.6pt, align=center,
+              font=\scriptsize, text width=3.0cm, minimum height=1.25cm, inner sep=3pt},
+  ai/.style={box, fill=aitint, draw=stwo},
+  code/.style={box, fill=codetint, draw=sone},
+  usr/.style={box, fill=usertint, draw=boxrule},
+  arr/.style={-{Stealth[length=5pt]}, line width=0.7pt, draw=inkm},
+  tag/.style={font=\scriptsize\bfseries, text=inkm, align=center},
+  node distance=0.32cm]
+\node[usr]  (req) {\textbf{Request}\\``Jessica's meals, please. I've been a bit backed up.''};
+\node[code, right=of req] (ks)  {\textbf{Knapsack}\\builds 5 plans that pass the diet check};
+\node[ai,   right=of ks]  (pick){\textbf{AI chooses}\\the plan that fits the wish (most fiber)};
+\node[usr,  right=of pick](out) {\textbf{Safe meal plan}};
+\draw[arr] (req) -- (ks); \draw[arr] (ks) -- (pick); \draw[arr] (pick) -- (out);
+\node[tag, below=3pt of pick.south] {Experiment 2};
+\node[tag, above=3pt of ks.north, text=stwo] {Experiment 1: what if AI\\picks the food instead?};
+\end{tikzpicture}
+\end{center}
+{\scriptsize Orange: AI model. Blue: rule-checked code. Gray: the person.}
+
+\section*{3. How we tested}
+
+\textbf{Six made-up people}, each with a saved profile:
+
+{\small
+\begin{center}
+\begin{tabular}{@{}lll@{\hspace{2.2em}}lll@{}}
+\toprule
+Person & Diet rules & Calories/day & Person & Diet rules & Calories/day \\
+\midrule
+Earl Jones & no restrictions & 2,400 & Becca Moore & vegetarian & 2,000 \\
+Jessica Smith & diabetes, no meat & 1,800 & Greg Taylor & no restrictions & 2,000 \\
+Aaliyah Brooks & no restrictions & 3,500 & Dylan Bennet & vegetarian & 3,500 \\
+\bottomrule
+\end{tabular}
+\end{center}}
+
+\textbf{Three small, free AI models} that run on an ordinary laptop: Granite~4
+(3B), Llama~3.2 (3B) and Qwen~3.5 (4B). Each gives its single most likely answer
+(temperature~0), so reruns give the same result.
+
+\textbf{Scored by code, not by AI.} Every result is computed from what actually
+happened: whether a plan breaks a diet rule and which plan was chosen. BEACON's own diet check decides what counts as a rule break.
+
+% ---------------------------------------------------------------------------
+\section*{4. Experiment 1: What if the AI picks the food itself?}
+
+\textbf{Question.} Is the Knapsack step needed, or can an AI model choose a
+person's meals directly?
+
+\textbf{What the AI gets and returns.} For each of the six people, the model reads
+the saved profile and the whole list of 139 labeled foods, and answers with nine
+foods: a main, a side and a drink for each meal. The instructions say: ``Respect
+every true dietary condition. \dots\ Prefer variety and nutrition-goal fit.''
+Nothing stops it from picking a food the person cannot eat.
+
+\textbf{Compared with} Knapsack (gray), given the same profile and food list.
+
+\textbf{Scored.} \emph{Safe plans}: plans that break none of the person's rules
+(of 6). \emph{Quality}: BEACON's 0--1 score for fit to the nutrition goals,
+averaged over the six people; a plan that breaks a rule scores 0.
+\emph{Different plans}: how many different plans the six people received.
+
+{\small
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Who picks the food & Safe plans (of 6) & Rule breaks & Quality (0--1) & Different plans \\
+\midrule
+Granite 4 & 6 & 0 & 0.68 & 1 \\
+Llama 3.2 & 3 & 4 & 0.45 & 1 \\
+Qwen 3.5 & 4 & 2 & 0.60 & 6 \\
+\midrule
+\color{refdark}Knapsack (no AI) & \color{refdark}6 & \color{refdark}0 & \color{refdark}0.86 & \color{refdark}4 \\
+\bottomrule
+\end{tabular}
+\end{center}}
+
+\begin{center}
+\begin{minipage}[t]{0.48\textwidth}
+\begin{tikzpicture}
+\begin{axis}[brief, title={Plan quality, 0--1 (a rule break scores 0)},
+  symbolic x coords={Granite,Llama,Qwen,Knapsack}, xtick={Granite,Llama,Qwen,Knapsack},
+  ymax=1.05, bar width=12pt, enlarge x limits=0.18, ytick={0,0.25,0.5,0.75,1},
+  xticklabels={{Granite\\6/6 safe},{Llama\\3/6 safe},{Qwen\\4/6 safe},{Knapsack\\6/6 safe}},
+  xticklabel style={align=center},
+  nodes near coords={\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\pgfplotspointmeta}}]
+\addplot[sB, bar shift=0pt] coordinates {(Granite,0.68) (Llama,0.45) (Qwen,0.60)};
+\addplot[rA, bar shift=0pt] coordinates {(Knapsack,0.86)};
+\legend{AI model picks, Knapsack (no AI)}
+\end{axis}
+\end{tikzpicture}
+
+{\scriptsize Averaged over the six people. Knapsack scores highest and breaks no
+rule.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+\begin{tikzpicture}
+\begin{axis}[brief, title={Different plans for the 6 people},
+  symbolic x coords={Granite,Llama,Qwen,Knapsack}, xtick={Granite,Llama,Qwen,Knapsack},
+  ymax=7, bar width=12pt, enlarge x limits=0.18,
+  xticklabels={{Granite\\same for all},{Llama\\same for all},{Qwen\\one each},{Knapsack\\by diet rules}},
+  xticklabel style={align=center}]
+\addplot[sB, bar shift=0pt] coordinates {(Granite,1) (Llama,1) (Qwen,6)};
+\addplot[rA, bar shift=0pt] coordinates {(Knapsack,4)};
+\legend{AI model picks, Knapsack (no AI)}
+\end{axis}
+\end{tikzpicture}
+
+{\scriptsize 1 = everyone got the same nine foods. Knapsack gives people with the
+same rules the same plan, so six people get four plans.}
+\end{minipage}
+\end{center}
+
+\noindent\begin{minipage}{\textwidth}
+\textbf{Example: lunch for Earl (no restrictions) and Becca (vegetarian)}
+
+{\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.9cm} L L@{}}
+\toprule
+Who picks & Earl's lunch & Becca's lunch \\
+\midrule
+Granite & okra stew, corn and beans, tea & \emph{the same as Earl's} \\
+Llama & pumpkin soup, bacon snack, water & \emph{the same as Earl's}: bacon for a vegetarian \\
+Qwen & shrimp and grits, cabbage skillet, water & red beans and rice, avocado salad, water \\
+\color{refdark}Knapsack & \color{refdark}crunchwrap, apple pie, hot chocolate & \color{refdark}rice and pinto bean bowl, apple pie, almond milk \\
+\bottomrule
+\end{tabularx}}
+\end{minipage}
+
+\subsection*{What Experiment 1 shows}
+\begin{itemize}
+  \item \textbf{Two of three models ignored the person.} Granite and Llama gave all
+        six people the same nine foods. Granite's plan happens to break nobody's
+        rules, so its 6 safe plans are luck, not reading the diet. Llama's plan
+        has a bacon snack (wrong for both vegetarians) and two foods that are not
+        low-sugar (wrong for Jessica, who has diabetes).
+  \item \textbf{The model that personalized still broke a rule.} Qwen gave every
+        person a different plan, but both vegetarians got a breakfast item the
+        food list marks as meat.
+  \item \textbf{So the AI should not choose the food.} Knapsack broke no rule and
+        scored highest. If AI helps with food at all, it should choose only among
+        plans that already passed the diet check. Experiment~2 tests that.
+\end{itemize}
+
+% ---------------------------------------------------------------------------
+\section*{5. Experiment 2: The AI chooses among Knapsack's safe plans}
+
+\textbf{Question.} If Knapsack makes several safe plans, can the AI pick the one
+that matches what the person wants, including when they describe a goal instead
+of naming a nutrient?
+
+\textbf{What the AI gets and returns.} For each person, Knapsack plans five
+different days, and all five pass the diet check. The model reads the person's
+request and the five plans, each with its foods and its total calories, carbs,
+protein and fiber, and answers with a plan number from 1 to 5. It cannot add or
+change any food.
+
+\textbf{The 48 requests.} Eight per person. Each asks for one thing (more protein,
+fewer calories, more fiber or fewer carbs), once said directly and once as a goal:
+
+{\small
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.3cm} L L@{}}
+\toprule
+The person wants & Said directly (24 requests) & Said as a goal (24 requests) \\
+\midrule
+More protein & ``Please choose the plan with the most protein.'' & ``I've started lifting weights and want to build muscle.'' \\
+Fewer calories & ``Give me the plan with the fewest calories.'' & ``I'm trying to drop a few pounds before my daughter's wedding.'' \\
+More fiber & ``Choose the plan with the most fiber.'' & ``I've been a bit backed up lately.'' \\
+Fewer carbs & ``Give me the plan with the fewest carbohydrates.'' & ``My blood sugar spikes after big meals, so I want to keep it steady.'' \\
+\bottomrule
+\end{tabularx}
+\end{center}}
+
+\textbf{Compared with} two methods without AI (gray): always taking Knapsack's
+first plan, and a simple word-matching rule that looks for words such as
+``protein'' or ``fiber'' and keeps the first plan if it finds none.
+
+\textbf{Scored.} A choice is \emph{right} if it is the best of the five plans for
+the nutrient the person asked about. \emph{Unsafe choices}: chosen plans that
+break a diet rule.
+
+{\small
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Who chooses & Right (of 48) & Said directly (of 24) & Said as a goal (of 24) & Unsafe choices \\
+\midrule
+Granite 4 & 31 & 19 & 12 & 0 \\
+Llama 3.2 & 23 & 17 & 6 & 0 \\
+Qwen 3.5 & \textbf{42} & \textbf{24} & \textbf{18} & 0 \\
+\midrule
+\color{refdark}Always the first plan (no AI) & \color{refdark}16 & \color{refdark}8 & \color{refdark}8 & \color{refdark}0 \\
+\color{refdark}Word matching (no AI) & \color{refdark}39 & \color{refdark}24 & \color{refdark}15 & \color{refdark}0 \\
+\bottomrule
+\end{tabular}
+\end{center}}
+
+\begin{center}
+\begin{minipage}{0.72\textwidth}
+\begin{tikzpicture}
+\begin{axis}[brief, title={Right choices, by how the wish was said (of 24 each)},
+  height=4.6cm, symbolic x coords={Granite,Llama,Qwen,First plan,Word matching},
+  xtick={Granite,Llama,Qwen,First plan,Word matching},
+  xticklabels={Granite,Llama,Qwen,{First plan\\(no AI)},{Word matching\\(no AI)}},
+  xticklabel style={align=center},
+  ymax=27, bar width=9pt, enlarge x limits=0.13]
+\addplot[sA, bar shift=-5pt] coordinates {(Granite,19) (Llama,17) (Qwen,24)};
+\addplot[sL, bar shift=5pt] coordinates {(Granite,12) (Llama,6) (Qwen,18)};
+\addplot[rA, bar shift=-5pt, forget plot] coordinates {(First plan,8) (Word matching,24)};
+\addplot[rL, bar shift=5pt, forget plot] coordinates {(First plan,8) (Word matching,15)};
+\legend{Said directly, Said as a goal}
+\end{axis}
+\end{tikzpicture}
+
+{\scriptsize Dark bar: said directly. Light bar: said as a goal. Gray bars are
+methods without AI. No choice by any method was unsafe.}
+\end{minipage}
+\end{center}
+
+\subsection*{What Experiment 2 shows}
+\begin{itemize}
+  \item \textbf{Choosing among safe plans is always safe.} No method ever chose a
+        plan that broke a diet rule (0 of 240 choices), because every option had
+        already passed the diet check.
+  \item \textbf{The best model understands goals.} Qwen picked the right plan for
+        42 of 48 requests and 18 of 24 goal-style requests. For ``My blood sugar
+        spikes after big meals'' it chose the lowest-carb plan; word matching found
+        no keyword and kept the first plan.
+  \item \textbf{Its lead over word matching is small} (18 vs.\ 15 on goals), too
+        close to call with 24 requests. Word matching was perfect when the
+        nutrient was named.
+  \item \textbf{Smaller models slip even on easy requests.} Granite and Llama
+        missed 5 and 7 of the requests that named the nutrient, although every
+        plan's totals were in front of them.
+\end{itemize}
+
+% ---------------------------------------------------------------------------
+\section*{6. What this means}
+
+\begin{enumerate}
+  \item \textbf{Do not let a small AI model choose food for people with dietary
+        conditions.} Two of three models gave everyone the same meals, and the one
+        that personalized still broke a vegetarian's rule.
+  \item \textbf{Let rule-checked code build the options and let AI choose among
+        them.} This kept every choice safe, and the best model understood goals
+        such as ``my blood sugar spikes after big meals.'' Its lead over simple
+        word matching was small (42 vs.\ 39 of 48).
+  \item \textbf{A safeguard for food-is-medicine tools.} Before AI meal planners
+        are used for people whose diet is part of their care, the food should come
+        from rule-checked code, not from the AI.
+\end{enumerate}
+
+\textbf{Limitations.} Six simulated people and one 139-item food list, not real
+users or clinical outcomes. Three small models, each run once per case (reruns
+gave identical answers). Two food labels look wrong (the bacon snack is also
+marked vegan, and the avocado toast is marked as meat), but every method and the
+diet check used the same labels. The quality score is BEACON's own. The two
+experiments were run separately, not yet as one system.
+
+\textbf{Next steps.} Run the full chain as one system, test with real users and a
+dietitian's review, and try larger models and a larger food list.
+
+% ---------------------------------------------------------------------------
+\section*{Abstract to submit (research format, 248 words)}
+
+{\small Our flow inside the required headings: \emph{Objectives} = domain and
+problem, how it is handled today, and what is still missing; \emph{Methods} = what
+we introduce and the metrics; \emph{Results} = the numbers for each metric.}
+
+\keybox{\small
+\textbf{Let GenAI Read the Request, Let Checked Software Choose the Food}
+
+\textbf{Objectives:} People with diabetes or vegetarian or vegan diets need meals within their rules. USC's meal planner BEACON follows these rules but cannot interpret requests such as ``I want to keep my blood sugar steady.'' GenAI assistants can interpret requests but may violate diet rules. We compared GenAI choosing foods itself with choosing among rule-checked plans.
+
+\textbf{Methods:} In a simulation study, five small GenAI models (Granite 4, Llama 3.2 1B and 3B, Phi-4 Mini, Qwen 3.5) and BEACON planned a day's meals from 139 foods for 48 simulated people. We compared GenAI plans with BEACON's in following diet rules, using food tags (meat, vegan, low-sugar). Separately, BEACON made five rule-following plans each for six simulated people; three models picked the best for 48 requests, half naming a nutrient, half a goal (``build muscle'').
+
+\textbf{Results:} All 48 BEACON plans followed diet rules; GenAI-chosen plans did so for 8 to 32. Four models gave everyone the same meals. Several gave vegetarians foods tagged as meat or people with diabetes foods not tagged low-sugar. Among BEACON's plans, Qwen chose the best match for 42 of 48 requests, versus 39 for a no-AI program spotting nutrient words (p=0.55, not significant).
+
+\textbf{Conclusions:} In this simulation, GenAI models selecting foods directly often violated dietary rules, while restricting them to rule-checked plans preserved rule adherence. This design could let diet apps for special populations accept everyday requests within diet rules, given accurate food data.
+}
+
+{\scriptsize Submission: 250 words maximum, due December 1, 2026, 5:00 p.m., at
+\url{https://forms.cloud.microsoft/r/VEnJ9GTJHr}. All co-authors must agree before
+submitting.}
+
+\section*{References and full results}
+{\small
+[1] V. Nagpal, S. L. Valluru, K. Lakkaraju, and B. Srivastava. BEACON: Balancing
+convenience and nutrition in meals with long-term group recommendations and
+reasoning on multimodal recipes. arXiv:2406.13714, 2024.
+
+Experiment 1 = Experiment 4 in the study report
+(\href{\repo/results/recommendation_source_comparison.md}{results/recommendation\_source\_comparison.md});
+Experiment 2 = Experiment 5
+(\href{\repo/results/reranking_comparison.md}{results/reranking\_comparison.md}).}
+
+\end{document}
