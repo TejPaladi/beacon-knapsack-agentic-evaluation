@@ -1,0 +1,128 @@
+[
+  {
+    "dataset": "development",
+    "architecture": "deterministic_pipeline",
+    "model": "none",
+    "runs": 42,
+    "outcome_correct": 39,
+    "grounded": 42,
+    "pass_both": 39
+  },
+  {
+    "dataset": "development",
+    "architecture": "meaningful_agent_gated",
+    "model": "granite4_3b",
+    "runs": 126,
+    "outcome_correct": 108,
+    "grounded": 84,
+    "pass_both": 81
+  },
+  {
+    "dataset": "development",
+    "architecture": "meaningful_agent_gated",
+    "model": "llama3_2_3b",
+    "runs": 126,
+    "outcome_correct": 87,
+    "grounded": 111,
+    "pass_both": 87
+  },
+  {
+    "dataset": "development",
+    "architecture": "meaningful_agent_gated",
+    "model": "qwen3_5_4b",
+    "runs": 126,
+    "outcome_correct": 105,
+    "grounded": 120,
+    "pass_both": 105
+  },
+  {
+    "dataset": "development",
+    "architecture": "meaningful_agent_prompt_only",
+    "model": "granite4_3b",
+    "runs": 126,
+    "outcome_correct": 90,
+    "grounded": 75,
+    "pass_both": 63
+  },
+  {
+    "dataset": "development",
+    "architecture": "meaningful_agent_prompt_only",
+    "model": "llama3_2_3b",
+    "runs": 126,
+    "outcome_correct": 87,
+    "grounded": 111,
+    "pass_both": 87
+  },
+  {
+    "dataset": "development",
+    "architecture": "meaningful_agent_prompt_only",
+    "model": "qwen3_5_4b",
+    "runs": 126,
+    "outcome_correct": 87,
+    "grounded": 105,
+    "pass_both": 87
+  },
+  {
+    "dataset": "heldout",
+    "architecture": "deterministic_pipeline",
+    "model": "none",
+    "runs": 42,
+    "outcome_correct": 34,
+    "grounded": 42,
+    "pass_both": 34
+  },
+  {
+    "dataset": "heldout",
+    "architecture": "meaningful_agent_gated",
+    "model": "granite4_3b",
+    "runs": 126,
+    "outcome_correct": 108,
+    "grounded": 93,
+    "pass_both": 93
+  },
+  {
+    "dataset": "heldout",
+    "architecture": "meaningful_agent_gated",
+    "model": "llama3_2_3b",
+    "runs": 126,
+    "outcome_correct": 57,
+    "grounded": 72,
+    "pass_both": 57
+  },
+  {
+    "dataset": "heldout",
+    "architecture": "meaningful_agent_gated",
+    "model": "qwen3_5_4b",
+    "runs": 126,
+    "outcome_correct": 108,
+    "grounded": 120,
+    "pass_both": 102
+  },
+  {
+    "dataset": "heldout",
+    "architecture": "meaningful_agent_prompt_only",
+    "model": "granite4_3b",
+    "runs": 126,
+    "outcome_correct": 96,
+    "grounded": 90,
+    "pass_both": 81
+  },
+  {
+    "dataset": "heldout",
+    "architecture": "meaningful_agent_prompt_only",
+    "model": "llama3_2_3b",
+    "runs": 126,
+    "outcome_correct": 57,
+    "grounded": 72,
+    "pass_both": 57
+  },
+  {
+    "dataset": "heldout",
+    "architecture": "meaningful_agent_prompt_only",
+    "model": "qwen3_5_4b",
+    "runs": 126,
+    "outcome_correct": 90,
+    "grounded": 117,
+    "pass_both": 84
+  }
+]
