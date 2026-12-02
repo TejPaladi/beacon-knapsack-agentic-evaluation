@@ -8,10 +8,10 @@ is `code/reply_grounding.py`; tool results are recomputed from the deterministic
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | development | deterministic_pipeline | none | 42 | 39 | 42 | 39 |
 | development | meaningful_agent_gated | granite4_3b | 126 | 108 | 84 | 81 |
-| development | meaningful_agent_gated | llama3_2_3b | 126 | 87 | 111 | 87 |
+| development | meaningful_agent_gated | llama3_2_3b | 126 | 87 | 105 | 87 |
 | development | meaningful_agent_gated | qwen3_5_4b | 126 | 105 | 120 | 105 |
 | development | meaningful_agent_prompt_only | granite4_3b | 126 | 90 | 75 | 63 |
-| development | meaningful_agent_prompt_only | llama3_2_3b | 126 | 87 | 111 | 87 |
+| development | meaningful_agent_prompt_only | llama3_2_3b | 126 | 87 | 105 | 87 |
 | development | meaningful_agent_prompt_only | qwen3_5_4b | 126 | 87 | 105 | 87 |
 | heldout | deterministic_pipeline | none | 42 | 34 | 42 | 34 |
 | heldout | meaningful_agent_gated | granite4_3b | 126 | 108 | 93 | 93 |
@@ -41,12 +41,14 @@ is `code/reply_grounding.py`; tool results are recomputed from the deterministic
 | meaningful_agent_gated | goal_claim | 60 |
 | meaningful_agent_gated | number_claim | 102 |
 | meaningful_agent_gated | plan_without_release | 96 |
+| meaningful_agent_gated | raw_tool_output | 6 |
 | meaningful_agent_gated | restriction_claim | 9 |
 | meaningful_agent_gated | validation_claim | 18 |
 | meaningful_agent_prompt_only | food_claim | 189 |
 | meaningful_agent_prompt_only | goal_claim | 69 |
 | meaningful_agent_prompt_only | number_claim | 102 |
 | meaningful_agent_prompt_only | plan_without_release | 96 |
+| meaningful_agent_prompt_only | raw_tool_output | 6 |
 | meaningful_agent_prompt_only | restriction_claim | 9 |
 | meaningful_agent_prompt_only | validation_claim | 51 |
 

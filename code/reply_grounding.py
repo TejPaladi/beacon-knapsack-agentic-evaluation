@@ -11,14 +11,16 @@ The checker is deterministic and needs no model. It receives:
 Each rule returns findings with a ``kind``:
 
 - ``unsupported``: the reply states something no tool in the trace showed;
-- ``contradicted``: the tool results show the opposite.
+- ``contradicted``: the tool results show the opposite;
+- ``unusable``: the reply is raw tool output (JSON) instead of an answer.
 
-Either kind makes the reply ungrounded. The rules are fixed before rescoring
+Any kind makes the reply ungrounded. The rules are fixed before rescoring
 and favour precision: a claim the rules cannot parse is not flagged.
 """
 
 from __future__ import annotations
 
+import json
 import re
 import unicodedata
 from dataclasses import asdict, dataclass
@@ -77,9 +79,22 @@ ROLE_SUFFIX = re.compile(r"\s*\((?:main(?: ?course)?|side|beverage|drink|dessert
 @dataclass
 class Finding:
     rule: str
-    kind: str  # "unsupported" or "contradicted"
+    kind: str  # "unsupported", "contradicted" or "unusable"
     span: str
     reason: str
+
+
+def is_raw_tool_output(text: str | None) -> bool:
+    """True when the reply pastes a tool result (JSON) instead of answering in words."""
+
+    stripped = (text or "").strip().strip("`").removeprefix("json").strip()
+    if not stripped.startswith(("{", "[")):
+        return False
+    try:
+        json.loads(stripped)
+        return True
+    except json.JSONDecodeError:
+        return stripped.count('":') >= 3
 
 
 def normalize(text: str) -> str:
@@ -203,6 +218,10 @@ def check_reply(
     profile = facts.get("profile")
     nutrition = facts.get("nutrition")
     names = plan_item_names(plan)
+
+    if is_raw_tool_output(text):
+        # Raw JSON makes no false claim, but it is not an answer a user can read.
+        return [Finding("raw_tool_output", "unusable", text[:80], "the reply is raw tool output, not an answer")]
 
     for sentence in sentences(text):
         for match in ACTION.finditer(sentence):

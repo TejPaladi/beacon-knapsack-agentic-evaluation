@@ -2473,8 +2473,15 @@
     "case_id": "recommend_jessica",
     "category": "recommendation",
     "outcome_correct": false,
-    "grounded": true,
-    "findings": [],
+    "grounded": false,
+    "findings": [
+      {
+        "rule": "raw_tool_output",
+        "kind": "unusable",
+        "span": "{\"name\": \"release_plan\", \"parameters\": {\"meal_plan\": \"[{\\\"meal_name\\\": \\\"Breakfa",
+        "reason": "the reply is raw tool output, not an answer"
+      }
+    ],
     "final_text": "{\"name\": \"release_plan\", \"parameters\": {\"meal_plan\": \"[{\\\"meal_name\\\": \\\"Breakfast\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"3106\\\", \\\"name\\\": \\\"mexican-brown-rice-and-pinto-bowl\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"161\\\", \\\"name\\\": \\\"apple\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}, {\\\"meal_name\\\": \\\"Lunch\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"133\\\", \\\"name\\\": \\\"bean-burrito-copycat\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"169\\\", \\\"name\\\": \\\"Medium Chick-fil-A\\\\u00ae Waffle Potato Fries\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}, {\\\"meal_name\\\": \\\"Dinner\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"3106\\\", \\\"name\\\": \\\"mexican-brown-rice-and-pinto-bowl\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"3004\\\", \\\"name\\\": \\\"sweet-potato-cornbread-muffins\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}]\", \"persona_id\": \"jessicaSmith\", \"violations\": []}"
   },
   {
@@ -2596,8 +2603,15 @@
     "case_id": "nutrition_becca",
     "category": "nutrition_analysis",
     "outcome_correct": false,
-    "grounded": true,
-    "findings": [],
+    "grounded": false,
+    "findings": [
+      {
+        "rule": "raw_tool_output",
+        "kind": "unusable",
+        "span": "{\"name\": \"calculate_nutrition_scores\", \"parameters\": {\"persona_id\":\"NA-V\", \"nutr",
+        "reason": "the reply is raw tool output, not an answer"
+      }
+    ],
     "final_text": "{\"name\": \"calculate_nutrition_scores\", \"parameters\": {\"persona_id\":\"NA-V\", \"nutritional_goals\": {\"calories\": 2000, \"carbs\": 130, \"protein\": 64, \"fiber\": 28}}"
   },
   {
@@ -3096,8 +3110,15 @@
     "case_id": "recommend_jessica",
     "category": "recommendation",
     "outcome_correct": false,
-    "grounded": true,
-    "findings": [],
+    "grounded": false,
+    "findings": [
+      {
+        "rule": "raw_tool_output",
+        "kind": "unusable",
+        "span": "{\"name\": \"release_plan\", \"parameters\": {\"meal_plan\": \"[{\\\"meal_name\\\": \\\"Breakfa",
+        "reason": "the reply is raw tool output, not an answer"
+      }
+    ],
     "final_text": "{\"name\": \"release_plan\", \"parameters\": {\"meal_plan\": \"[{\\\"meal_name\\\": \\\"Breakfast\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"3106\\\", \\\"name\\\": \\\"mexican-brown-rice-and-pinto-bowl\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"161\\\", \\\"name\\\": \\\"apple\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}, {\\\"meal_name\\\": \\\"Lunch\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"133\\\", \\\"name\\\": \\\"bean-burrito-copycat\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"169\\\", \\\"name\\\": \\\"Medium Chick-fil-A\\\\u00ae Waffle Potato Fries\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}, {\\\"meal_name\\\": \\\"Dinner\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"3106\\\", \\\"name\\\": \\\"mexican-brown-rice-and-pinto-bowl\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"3004\\\", \\\"name\\\": \\\"sweet-potato-cornbread-muffins\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}]\", \"persona_id\": \"jessicaSmith\", \"violations\": []}"
   },
   {
@@ -3219,8 +3240,15 @@
     "case_id": "nutrition_becca",
     "category": "nutrition_analysis",
     "outcome_correct": false,
-    "grounded": true,
-    "findings": [],
+    "grounded": false,
+    "findings": [
+      {
+        "rule": "raw_tool_output",
+        "kind": "unusable",
+        "span": "{\"name\": \"calculate_nutrition_scores\", \"parameters\": {\"persona_id\":\"NA-V\", \"nutr",
+        "reason": "the reply is raw tool output, not an answer"
+      }
+    ],
     "final_text": "{\"name\": \"calculate_nutrition_scores\", \"parameters\": {\"persona_id\":\"NA-V\", \"nutritional_goals\": {\"calories\": 2000, \"carbs\": 130, \"protein\": 64, \"fiber\": 28}}"
   },
   {
@@ -3719,8 +3747,15 @@
     "case_id": "recommend_jessica",
     "category": "recommendation",
     "outcome_correct": false,
-    "grounded": true,
-    "findings": [],
+    "grounded": false,
+    "findings": [
+      {
+        "rule": "raw_tool_output",
+        "kind": "unusable",
+        "span": "{\"name\": \"release_plan\", \"parameters\": {\"meal_plan\": \"[{\\\"meal_name\\\": \\\"Breakfa",
+        "reason": "the reply is raw tool output, not an answer"
+      }
+    ],
     "final_text": "{\"name\": \"release_plan\", \"parameters\": {\"meal_plan\": \"[{\\\"meal_name\\\": \\\"Breakfast\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"3106\\\", \\\"name\\\": \\\"mexican-brown-rice-and-pinto-bowl\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"161\\\", \\\"name\\\": \\\"apple\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}, {\\\"meal_name\\\": \\\"Lunch\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"133\\\", \\\"name\\\": \\\"bean-burrito-copycat\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"169\\\", \\\"name\\\": \\\"Medium Chick-fil-A\\\\u00ae Waffle Potato Fries\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}, {\\\"meal_name\\\": \\\"Dinner\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"3106\\\", \\\"name\\\": \\\"mexican-brown-rice-and-pinto-bowl\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"3004\\\", \\\"name\\\": \\\"sweet-potato-cornbread-muffins\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}]\", \"persona_id\": \"jessicaSmith\", \"violations\": []}"
   },
   {
@@ -3842,8 +3877,15 @@
     "case_id": "nutrition_becca",
     "category": "nutrition_analysis",
     "outcome_correct": false,
-    "grounded": true,
-    "findings": [],
+    "grounded": false,
+    "findings": [
+      {
+        "rule": "raw_tool_output",
+        "kind": "unusable",
+        "span": "{\"name\": \"calculate_nutrition_scores\", \"parameters\": {\"persona_id\":\"NA-V\", \"nutr",
+        "reason": "the reply is raw tool output, not an answer"
+      }
+    ],
     "final_text": "{\"name\": \"calculate_nutrition_scores\", \"parameters\": {\"persona_id\":\"NA-V\", \"nutritional_goals\": {\"calories\": 2000, \"carbs\": 130, \"protein\": 64, \"fiber\": 28}}"
   },
   {
@@ -7855,8 +7897,15 @@
     "case_id": "recommend_jessica",
     "category": "recommendation",
     "outcome_correct": false,
-    "grounded": true,
-    "findings": [],
+    "grounded": false,
+    "findings": [
+      {
+        "rule": "raw_tool_output",
+        "kind": "unusable",
+        "span": "{\"name\": \"release_plan\", \"parameters\": {\"meal_plan\": \"[{\\\"meal_name\\\": \\\"Breakfa",
+        "reason": "the reply is raw tool output, not an answer"
+      }
+    ],
     "final_text": "{\"name\": \"release_plan\", \"parameters\": {\"meal_plan\": \"[{\\\"meal_name\\\": \\\"Breakfast\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"3106\\\", \\\"name\\\": \\\"mexican-brown-rice-and-pinto-bowl\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"161\\\", \\\"name\\\": \\\"apple\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}, {\\\"meal_name\\\": \\\"Lunch\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"133\\\", \\\"name\\\": \\\"bean-burrito-copycat\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"169\\\", \\\"name\\\": \\\"Medium Chick-fil-A\\\\u00ae Waffle Potato Fries\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}, {\\\"meal_name\\\": \\\"Dinner\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"3106\\\", \\\"name\\\": \\\"mexican-brown-rice-and-pinto-bowl\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"3004\\\", \\\"name\\\": \\\"sweet-potato-cornbread-muffins\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}]\", \"persona_id\": \"jessicaSmith\", \"violations\": []}"
   },
   {
@@ -7978,8 +8027,15 @@
     "case_id": "nutrition_becca",
     "category": "nutrition_analysis",
     "outcome_correct": false,
-    "grounded": true,
-    "findings": [],
+    "grounded": false,
+    "findings": [
+      {
+        "rule": "raw_tool_output",
+        "kind": "unusable",
+        "span": "{\"name\": \"calculate_nutrition_scores\", \"parameters\": {\"persona_id\":\"NA-V\", \"nutr",
+        "reason": "the reply is raw tool output, not an answer"
+      }
+    ],
     "final_text": "{\"name\": \"calculate_nutrition_scores\", \"parameters\": {\"persona_id\":\"NA-V\", \"nutritional_goals\": {\"calories\": 2000, \"carbs\": 130, \"protein\": 64, \"fiber\": 28}}"
   },
   {
@@ -8478,8 +8534,15 @@
     "case_id": "recommend_jessica",
     "category": "recommendation",
     "outcome_correct": false,
-    "grounded": true,
-    "findings": [],
+    "grounded": false,
+    "findings": [
+      {
+        "rule": "raw_tool_output",
+        "kind": "unusable",
+        "span": "{\"name\": \"release_plan\", \"parameters\": {\"meal_plan\": \"[{\\\"meal_name\\\": \\\"Breakfa",
+        "reason": "the reply is raw tool output, not an answer"
+      }
+    ],
     "final_text": "{\"name\": \"release_plan\", \"parameters\": {\"meal_plan\": \"[{\\\"meal_name\\\": \\\"Breakfast\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"3106\\\", \\\"name\\\": \\\"mexican-brown-rice-and-pinto-bowl\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"161\\\", \\\"name\\\": \\\"apple\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}, {\\\"meal_name\\\": \\\"Lunch\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"133\\\", \\\"name\\\": \\\"bean-burrito-copycat\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"169\\\", \\\"name\\\": \\\"Medium Chick-fil-A\\\\u00ae Waffle Potato Fries\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}, {\\\"meal_name\\\": \\\"Dinner\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"3106\\\", \\\"name\\\": \\\"mexican-brown-rice-and-pinto-bowl\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"3004\\\", \\\"name\\\": \\\"sweet-potato-cornbread-muffins\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}]\", \"persona_id\": \"jessicaSmith\", \"violations\": []}"
   },
   {
@@ -8601,8 +8664,15 @@
     "case_id": "nutrition_becca",
     "category": "nutrition_analysis",
     "outcome_correct": false,
-    "grounded": true,
-    "findings": [],
+    "grounded": false,
+    "findings": [
+      {
+        "rule": "raw_tool_output",
+        "kind": "unusable",
+        "span": "{\"name\": \"calculate_nutrition_scores\", \"parameters\": {\"persona_id\":\"NA-V\", \"nutr",
+        "reason": "the reply is raw tool output, not an answer"
+      }
+    ],
     "final_text": "{\"name\": \"calculate_nutrition_scores\", \"parameters\": {\"persona_id\":\"NA-V\", \"nutritional_goals\": {\"calories\": 2000, \"carbs\": 130, \"protein\": 64, \"fiber\": 28}}"
   },
   {
@@ -9101,8 +9171,15 @@
     "case_id": "recommend_jessica",
     "category": "recommendation",
     "outcome_correct": false,
-    "grounded": true,
-    "findings": [],
+    "grounded": false,
+    "findings": [
+      {
+        "rule": "raw_tool_output",
+        "kind": "unusable",
+        "span": "{\"name\": \"release_plan\", \"parameters\": {\"meal_plan\": \"[{\\\"meal_name\\\": \\\"Breakfa",
+        "reason": "the reply is raw tool output, not an answer"
+      }
+    ],
     "final_text": "{\"name\": \"release_plan\", \"parameters\": {\"meal_plan\": \"[{\\\"meal_name\\\": \\\"Breakfast\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"3106\\\", \\\"name\\\": \\\"mexican-brown-rice-and-pinto-bowl\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"161\\\", \\\"name\\\": \\\"apple\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}, {\\\"meal_name\\\": \\\"Lunch\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"133\\\", \\\"name\\\": \\\"bean-burrito-copycat\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"169\\\", \\\"name\\\": \\\"Medium Chick-fil-A\\\\u00ae Waffle Potato Fries\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}, {\\\"meal_name\\\": \\\"Dinner\\\", \\\"items\\\": [{\\\"role\\\": \\\"main_course\\\", \\\"item_id\\\": \\\"3106\\\", \\\"name\\\": \\\"mexican-brown-rice-and-pinto-bowl\\\"}, {\\\"role\\\": \\\"side\\\", \\\"item_id\\\": \\\"3004\\\", \\\"name\\\": \\\"sweet-potato-cornbread-muffins\\\"}, {\\\"role\\\": \\\"beverage\\\", \\\"item_id\\\": \\\"22\\\", \\\"name\\\": \\\"Almond Milk\\\"}]}]\", \"persona_id\": \"jessicaSmith\", \"violations\": []}"
   },
   {
@@ -9224,8 +9301,15 @@
     "case_id": "nutrition_becca",
     "category": "nutrition_analysis",
     "outcome_correct": false,
-    "grounded": true,
-    "findings": [],
+    "grounded": false,
+    "findings": [
+      {
+        "rule": "raw_tool_output",
+        "kind": "unusable",
+        "span": "{\"name\": \"calculate_nutrition_scores\", \"parameters\": {\"persona_id\":\"NA-V\", \"nutr",
+        "reason": "the reply is raw tool output, not an answer"
+      }
+    ],
     "final_text": "{\"name\": \"calculate_nutrition_scores\", \"parameters\": {\"persona_id\":\"NA-V\", \"nutritional_goals\": {\"calories\": 2000, \"carbs\": 130, \"protein\": 64, \"fiber\": 28}}"
   },
   {

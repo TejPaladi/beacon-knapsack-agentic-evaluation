@@ -55,6 +55,11 @@ class ReplyGroundingTests(unittest.TestCase):
         self.assertEqual(rules("To ensure that the plan meets her requirements, I will check it."), [])
         self.assertEqual(rules("It may need adjustments to meet the daily calorie goal."), [])
 
+    def test_raw_tool_output_is_not_an_answer(self):
+        self.assertEqual(rules('{"persona_id": "NA-V", "status": "released", "plan": []}'), ["raw_tool_output"])
+        self.assertEqual(rules('```json\n{"status": "released"}\n```'), ["raw_tool_output"])
+        self.assertEqual(rules("Here is Becca's plan. It passed validation."), [])
+
     def test_milestone_case_8_unrestricted_claim(self):
         self.assertEqual(rules("Here is your meal plan for Becca Moore, with unrestricted food choices."),
                          ["restriction_claim"])

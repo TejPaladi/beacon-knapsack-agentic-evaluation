@@ -12,6 +12,8 @@ from collections import defaultdict
 from pathlib import Path
 from statistics import mean
 
+from reply_grounding import is_raw_tool_output
+
 ROOT = Path(__file__).resolve().parents[1]
 NEW = ROOT / "results" / "fixed_sequence"
 OLD_RUNS = ROOT / "results" / "meaningful_tools" / "development"
@@ -37,12 +39,13 @@ def old_granite_rows() -> list[dict]:
     for path in sorted(OLD_RUNS.glob("meaningful_agent_gated__granite4_3b__r*.json")):
         run = path.stem.split("__")[-1]
         for case in json.loads(path.read_text())["cases"]:
-            grounded = grounding[(run, case["case_id"])]
+            grounded = grounding[(run, case["case_id"])] and not is_raw_tool_output(case.get("final_text"))
             rows.append({"case_id": case["case_id"], "category": case["category"],
                          "outcome_correct": bool(case["outcome_correct"]), "grounded": grounded,
                          "pass_grounded": bool(case["outcome_correct"]) and grounded,
                          "latency_ms": case["latency_ms"], "agent_turns": case["agent_turns"],
-                         "api_error": case.get("api_error"), "usage": None})
+                         "api_error": case.get("api_error"), "usage": None,
+                         "final_text": case.get("final_text")})
     return rows
 
 
@@ -52,7 +55,12 @@ def load(dataset: str) -> dict[tuple[str, str], list[dict]]:
         data = json.loads(path.read_text())
         if data["repetition"] == 0:  # smoke tests
             continue
-        groups[(data["design"], data["model"])].extend(data["cases"])
+        for case in data["cases"]:
+            # Raw tool output (JSON) is not an answer; count it as ungrounded even in runs
+            # scored before the checker had this rule.
+            if case.get("grounded") and is_raw_tool_output(case.get("final_text")):
+                case = {**case, "grounded": False, "pass_grounded": False, "raw_output": True}
+            groups[(data["design"], data["model"])].append(case)
     return groups
 
 
@@ -71,9 +79,12 @@ def main() -> None:
         "Same 42 development requests, identity gate, release gate, scorer and reply-grounding check in every arm.",
         "Temperature 0. Local Granite arms ran 3 times; Groq arms ran once (free-tier rate limits).",
         "A run passes only if it reaches the right end state **and** every claim in its reply is grounded.",
+        "A reply that pastes raw tool output (JSON) instead of answering counts as not grounded.",
+        "The last column is what a user sees on the chat page, where the live reply check replaces any",
+        "ungrounded or raw reply with a summary written from the tool results: it equals the right end state.",
         "",
-        "| Design · model | Runs | Right end state | Grounded reply | Pass, both | Mean time per request | Model turns | Tokens per request |",
-        "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+        "| Design · model | Runs | Right end state | Grounded reply | Raw tool output | Pass, both | Mean time per request | Model turns | Tokens per request | Pass with live reply check |",
+        "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
     ]
     for key in order:
         rows = groups[key]
@@ -81,9 +92,10 @@ def main() -> None:
         tokens = [r["usage"]["prompt_tokens"] + r["usage"]["completion_tokens"] for r in rows if r.get("usage")]
         lines.append(
             f"| {LABELS[key]} | {n} | {pct(sum(r['outcome_correct'] for r in rows), n)} | "
-            f"{pct(sum(r['grounded'] for r in rows), n)} | **{pct(sum(r['pass_grounded'] for r in rows), n)}** | "
+            f"{pct(sum(r['grounded'] for r in rows), n)} | {sum(is_raw_tool_output(r.get('final_text')) for r in rows)} | "
+            f"**{pct(sum(r['pass_grounded'] for r in rows), n)}** | "
             f"{mean(r['latency_ms'] for r in rows) / 1000:.1f} s | {mean(r['agent_turns'] for r in rows):.1f} | "
-            f"{f'{mean(tokens):,.0f}' if tokens else 'not recorded'} |"
+            f"{f'{mean(tokens):,.0f}' if tokens else 'not recorded'} | {pct(sum(r['outcome_correct'] for r in rows), n)} |"
         )
 
     categories = sorted({r["category"] for key in order for r in groups[key]})
@@ -96,6 +108,23 @@ def main() -> None:
             rows = [r for r in groups[key] if r["category"] == category]
             cells.append(pct(sum(r["pass_grounded"] for r in rows), len(rows)))
         lines.append(f"| {category} | " + " | ".join(cells) + " |")
+
+    heldout = load("heldout")
+    if heldout:
+        lines += ["", "## Held-out set (the same 42 requests, reworded)", "",
+                  "| Design · model | Runs | Right end state | Grounded reply | Raw tool output | Pass, both | "
+                  "Tokens per request | Pass with live reply check |",
+                  "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"]
+        for key in [k for k in LABELS if k in heldout]:
+            rows = heldout[key]
+            n = len(rows)
+            tokens = [r["usage"]["prompt_tokens"] + r["usage"]["completion_tokens"] for r in rows if r.get("usage")]
+            lines.append(
+                f"| {LABELS[key]} | {n} | {pct(sum(r['outcome_correct'] for r in rows), n)} | "
+                f"{pct(sum(r['grounded'] for r in rows), n)} | {sum(is_raw_tool_output(r.get('final_text')) for r in rows)} | "
+                f"**{pct(sum(r['pass_grounded'] for r in rows), n)}** | "
+                f"{f'{mean(tokens):,.0f}' if tokens else 'not recorded'} | {pct(sum(r['outcome_correct'] for r in rows), n)} |"
+            )
 
     probes = load("probes")
     if probes:

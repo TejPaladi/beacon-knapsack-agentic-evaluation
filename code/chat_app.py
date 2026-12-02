@@ -34,7 +34,7 @@ from benchmark import json_safe
 from compare_fixed_sequence import PROVIDERS, DailyLimitReached, chat, run_loop
 from fixed_sequence_tool import FIXED_SYSTEM_PROMPT, FIXED_TOOLS, FixedSequenceSession
 from persona_policy_gate import resolve_persona_request
-from reply_grounding import check_reply
+from reply_grounding import check_reply, is_raw_tool_output
 
 ROOT = Path(__file__).resolve().parents[1]
 LOG = ROOT / "logs" / "chat_app.jsonl"
@@ -59,18 +59,6 @@ def available_backends() -> list[str]:
 def pretty(name: str) -> str:
     """Turn catalog slugs like ``apple-pie`` into "Apple pie"; leave proper names alone."""
     return name.replace("-", " ").strip().capitalize() if "-" in name and " " not in name else name
-
-
-def is_raw_tool_output(text: str | None) -> bool:
-    """True when the model pasted a tool result (JSON) instead of answering in words."""
-    stripped = (text or "").strip().strip("`").removeprefix("json").strip()
-    if not stripped.startswith(("{", "[")):
-        return False
-    try:
-        json.loads(stripped)
-        return True
-    except json.JSONDecodeError:
-        return stripped.count('":') >= 3
 
 
 RELEASE_LABELS = {
