@@ -552,11 +552,11 @@ tests/      offline tests against the locally installed Beacon backend
 ```
 
 Commit hashes cited in the docs, reports, and raw run files (for example
-`8277306`, where H3a–H4 were committed) refer to the original commits. On
-5 November 2026 the history of `main` was rewritten to correct the author
-email and remove co-author lines, with file contents and commit dates
-unchanged. The original commits remain on GitHub under the tag
-[`pre-attribution-rewrite`](https://github.com/TejPaladi/beacon-knapsack-agentic-evaluation/tree/pre-attribution-rewrite).
+`8277306`, where H3a–H4 were committed) refer to commits made before
+5 November 2026, when the history of `main` was rewritten to correct the
+author email. File contents and commit dates were unchanged, so each cited
+hash has a matching commit with the same date and message in the current
+history.
 
 ## Scope and limitations
 
