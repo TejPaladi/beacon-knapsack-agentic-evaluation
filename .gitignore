@@ -40,3 +40,6 @@ paper/study_report/*.log
 paper/study_report/*.out
 paper/study_report/*.toc
 paper/study_report/*.zip
+
+# Local chat-page logs (fictional data, still kept out of git)
+logs/

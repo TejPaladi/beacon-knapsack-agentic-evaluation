@@ -433,6 +433,32 @@ and miss explicit numeric comparisons. H7b and H7c are supported and H7a is
 not. In an exploratory combination, the rules decide when they detect a cue and
 Qwen decides otherwise, satisfying 44 of 48.
 
+## Chat page
+
+[code/chat_app.py](code/chat_app.py) is a Gradio page where a person can use
+the agent. It runs the fixed-sequence design
+([results/fixed_sequence_comparison.md](results/fixed_sequence_comparison.md)):
+the model picks `fetch_persona_profile` or `plan_meals`, and code runs the
+recommender, validation and release. Beside the conversation, the page shows
+what the agent did and the result of three guardrails:
+
+| Guardrail | What it does |
+| --- | --- |
+| Identity gate | An unclear person gets a question; no model call and no tool run. |
+| Release gate | A plan that fails validation is never shown. A checkbox injects a broken plan to show this. |
+| Reply check | Every claim in the model's reply is checked against the tool results ([code/reply_grounding.py](code/reply_grounding.py)). An unsupported reply, or one that pastes raw tool output, is replaced by a summary written from the tool results. |
+
+```bash
+export GROQ_API_KEY=...     # optional: hosted gpt-oss-20b; without it only local granite4:3b is offered
+"$BEACON_PYTHON" -m pip install "gradio>=5,<6"
+"$BEACON_PYTHON" code/chat_app.py      # open http://127.0.0.1:7860
+```
+
+The page runs only on your own machine (127.0.0.1). If the hosted model's
+daily limit is reached, the local model answers instead. Each interaction is
+logged to `logs/chat_app.jsonl`, which git ignores. Personas are fictional;
+this is not medical advice.
+
 ## Setup
 
 ### 1. Obtain the compatible Beacon backend
